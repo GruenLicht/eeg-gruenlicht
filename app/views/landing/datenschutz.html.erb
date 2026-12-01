@@ -284,7 +284,11 @@
                     <h3 class="pt-2 font-medium text-slate-900">Speicherdauer und Löschung</h3>
 
                     <p>
-                        Die Gerätebindung besteht, bis Sie sie im Mitgliederportal entziehen oder sich in der App abmelden.
+                        Die Gerätebindung endet, wenn Sie sie im Mitgliederportal entziehen oder sich in der App
+                        abmelden, wenn sich die App 30 Tage lang nicht bei uns gemeldet hat, spätestens aber 180 Tage
+                        nach dem Koppeln; durch die Nutzung verlängert sie sich nicht. Die Verbindungsdaten des Geräts
+                        (öffentlicher Schlüssel, Gerätebezeichnung, App-Version und Plattform) löschen wir 30 Tage
+                        nach dem Ende der Gerätebindung.
                         „Meine Angaben" können Sie in der App jederzeit selbst löschen. Die Löschung Ihrer Daten können Sie
                         jederzeit unter
                         <%= mail_to "office@eeg-gruenlicht.at", "office@eeg-gruenlicht.at", class: "text-green-700 hover:text-green-800" %>
@@ -451,9 +455,18 @@
                     </p>
 
                     <p>
-                        Wir bewahren die Werte [PLATZHALTER: Dauer der Aufbewahrung] auf. Einzeln einsehen können
-                        sie [PLATZHALTER: wer die Werte einzeln sehen kann]. Wann wir sie außerdem löschen, steht
-                        unter „Widerruf, Speicherdauer und Löschung".
+                        Wir löschen die Werte 45 Tage nach ihrer Übermittlung, weil die Zählerwerte des
+                        Netzbetreibers mit bis zu drei Wochen Verzug eintreffen und der Vergleich so lange dauert.
+                        In welchen Fällen wir sie früher löschen, steht unter „Widerruf, Speicherdauer und
+                        Löschung".
+                    </p>
+
+                    <p>
+                        Einzeln sieht die Werte niemand in der Mitgliederverwaltung; dort steht je Verbindung nur,
+                        ob die Freigabe ein- oder ausgeschaltet ist. Über keine Schnittstelle werden die Werte
+                        wieder ausgegeben. Technischen Zugriff auf die Datenbank haben nur die Betreiber der Server.
+                        Den Vergleich mit den Zählerwerten werten wir nur als Kennzahlen je Energiegemeinschaft aus,
+                        ohne Bezug auf einzelne Mitglieder, und speichern diese Kennzahlen nicht.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Geräte in „Meine Angaben"</h3>
@@ -571,15 +584,15 @@
 
                     <p>
                         Die Werte der Live-Erzeugung bewahren wir in jedem Fall höchstens 13 Monate auf, die Werte
-                        des Live-Netzbezugs höchstens [PLATZHALTER: Dauer der Aufbewahrung].
+                        des Live-Netzbezugs höchstens 45 Tage nach ihrer Übermittlung.
                     </p>
 
                     <p>
                         Die Verbindungsdaten speichern wir für die Dauer der Verbindung und löschen sie 30 Tage nach
                         deren Ende, also 30 Tage nach dem Trennen, nach 30 Tagen ohne Kontakt oder nach dem Ablauf
-                        nach 180 Tagen. Einzige Ausnahme: Ist unser Datendienst beim Ende der Verbindung nicht
-                        erreichbar, holen wir den Widerruf der Verbindung nach; bis dahin bleiben die
-                        Verbindungsdaten gespeichert. Was mit den Geräten in „Meine Angaben" geschieht, steht im
+                        nach 180 Tagen. Einzige Ausnahme: Ist der Dienst, der Ihre Angaben unter „Meine Angaben"
+                        speichert, beim Ende der Verbindung nicht erreichbar, holen wir den Widerruf nach; bis dahin
+                        bleiben die Verbindungsdaten gespeichert. Was mit den Geräten in „Meine Angaben" geschieht, steht im
                         gleichnamigen Absatz oben.
                     </p>
 
