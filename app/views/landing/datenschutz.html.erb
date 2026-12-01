@@ -290,7 +290,7 @@
                         <%= mail_to "office@eeg-gruenlicht.at", "office@eeg-gruenlicht.at", class: "text-green-700 hover:text-green-800" %>
                         verlangen. Eine Schritt-für-Schritt-Anleitung sowie Angaben dazu, welche Daten gelöscht und
                         welche aus gesetzlichen Gründen aufbewahrt werden, finden Sie auf der Seite
-                        <%= link_to "Datenlöschung – App „EEG GrünLicht“", app_datenloeschung_path, class: "text-green-700 hover:text-green-800" %>.
+                        <%= link_to "Datenlöschung – App „EEG GrünLicht“ und Home-Assistant-Integration", app_datenloeschung_path, class: "text-green-700 hover:text-green-800" %>.
                     </p>
                 </div>
             </section>
@@ -327,7 +327,8 @@
 
                     <p>
                         Über jede neue Verbindung informieren wir Sie per E-Mail. Die Integration meldet sich etwa
-                        alle 30 Minuten bei unserer Schnittstelle. Bei jedem Start und einmal täglich meldet sie
+                        alle 30 Minuten bei unserer Schnittstelle, mit eingeschalteter Überschuss-Vorschau oder einer
+                        Live-Freigabe alle 15 Minuten. Bei jedem Start und einmal täglich meldet sie
                         dabei ihre Version, welche Freigaben eingeschaltet sind und dass sie keine Geräte steuert.
                         Die Verbindung geht immer von Ihrem Home Assistant aus.
                     </p>
@@ -418,9 +419,41 @@
                     </ul>
 
                     <p>
-                        Verbrauchswerte und Werte aus der Zeit vor Ihrer Einwilligung werden nicht übermittelt. Wir
-                        verwenden die Werte nur als Summe aller teilnehmenden Anlagen und bewahren sie 13 Monate
-                        auf. Wann wir sie außerdem löschen, steht unter „Widerruf, Speicherdauer und Löschung".
+                        Werte aus der Zeit vor Ihrer Einwilligung werden nicht übermittelt. Werte zu Ihrem
+                        Netzbezug übermittelt die Integration nur mit der eigenen Freigabe „Live-Netzbezug teilen".
+                        Wir verwenden die Werte der Live-Erzeugung nur als Summe aller teilnehmenden Anlagen und
+                        bewahren sie 13 Monate auf. Wann wir sie außerdem löschen, steht unter „Widerruf,
+                        Speicherdauer und Löschung".
+                    </p>
+
+                    <h3 class="pt-2 font-medium text-slate-900">Live-Netzbezug teilen (nur mit Ihrer Einwilligung)</h3>
+
+                    <p>
+                        Mit der Freigabe „Live-Netzbezug teilen" übermitteln Sie uns, wie viel Strom Sie an Ihrem
+                        Netzanschluss aus dem Netz beziehen und gegebenenfalls einspeisen. Die Freigabe ist
+                        standardmäßig ausgeschaltet und unabhängig von „Live-Erzeugung teilen". Die Übermittlung
+                        erfolgt nur mit Ihrer ausdrücklichen Einwilligung; den Zeitpunkt der Einwilligung speichern
+                        wir. Übermittelt werden:
+                    </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>je Viertelstunde der Mittelwert des Netzbezugs an Ihrem Netzanschluss in kW</li>
+                        <li>falls vorhanden, je Viertelstunde der Mittelwert der Netzeinspeisung an Ihrem
+                            Netzanschluss in kW</li>
+                    </ul>
+
+                    <p>
+                        Werte einzelner Geräte und Werte aus der Zeit vor Ihrer Einwilligung werden nicht
+                        übermittelt. Die Zählerwerte des Netzbetreibers erhalten wir erst nach einigen Tagen. Mit
+                        Ihren Live-Werten können wir den aktuellen Verbrauch und Überschuss der Gemeinschaft besser
+                        schätzen und vorhersagen. Dazu vergleichen wir sie mit Ihren später gelieferten
+                        Zählerwerten.
+                    </p>
+
+                    <p>
+                        Wir bewahren die Werte [PLATZHALTER: Dauer der Aufbewahrung] auf. Einzeln einsehen können
+                        sie [PLATZHALTER: wer die Werte einzeln sehen kann]. Wann wir sie außerdem löschen, steht
+                        unter „Widerruf, Speicherdauer und Löschung".
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Geräte in „Meine Angaben"</h3>
@@ -437,16 +470,11 @@
                     <p>
                         Schalten Sie die Freigabe ab, werden die Geräte nicht mehr aktualisiert. Noch nicht
                         übernommene Vorschläge aus Home Assistant werden dabei gelöscht; Ihre eigenen Angaben
-                        bleiben. Trennen Sie die Verbindung, ziehen wir offene Vorschläge ebenfalls zurück. Mit dem
-                        Ende der Verbindung (durch Trennen, nach 30 Tagen ohne Kontakt oder mit Ablauf nach 180
-                        Tagen) oder dem Ende Ihrer Mitgliedschaft endet auch diese Freigabe. Die Geräte bleiben in
-                        „Meine Angaben", werden aber nicht mehr aktualisiert. Sie können sie dort jederzeit selbst
-                        ändern oder löschen.
-                    </p>
-
-                    <p>
-                        Für Stellvertreter-Konten, also Konten, mit denen jemand stellvertretend für ein Mitglied
-                        angemeldet ist, nimmt unsere Schnittstelle keine Gerätemeldungen an.
+                        bleiben. Mit dem Ende der Verbindung (durch Trennen, nach 30 Tagen ohne Kontakt oder mit
+                        Ablauf nach 180 Tagen) oder dem Ende Ihrer Mitgliedschaft endet auch diese Freigabe; offene
+                        Vorschläge aus Home Assistant ziehen wir dann zurück. Bereits übernommene Angaben bleiben in
+                        „Meine Angaben", bis Sie sie löschen. Sie werden nicht mehr aktualisiert, und Sie können sie
+                        jederzeit selbst ändern oder löschen.
                     </p>
 
                     <p>
@@ -481,8 +509,8 @@
                         <li>die Version der Integration</li>
                         <li>den Zeitpunkt des letzten Kontakts</li>
                         <li>welche Freigaben eingeschaltet sind: Viertelstundenwerte, Haushaltsprofil (samt Datum
-                            der letzten Meldung), Geräte in „Meine Angaben", Live-Erzeugung und
-                            Überschuss-Vorschau</li>
+                            der letzten Meldung), Geräte in „Meine Angaben", Live-Erzeugung, Live-Netzbezug
+                            und Überschuss-Vorschau</li>
                         <li>die Meldung der Integration, dass sie keine Geräte steuert</li>
                     </ul>
 
@@ -513,10 +541,10 @@
                         lit. b DSGVO) sowie aus berechtigtem Interesse an einem sicheren Betrieb (Art. 6 Abs. 1
                         lit. f DSGVO). Die Anzeige des Verbindungsstatus in der Mitgliederverwaltung dient der
                         Betreuung der Mitglieder und dem Betrieb der Integration (Art. 6 Abs. 1 lit. f DSGVO). Das
-                        Haushaltsprofil, die Live-Erzeugung und die Geräte in „Meine Angaben" verarbeiten wir nur,
-                        wenn Sie das in der Integration freigeben; Rechtsgrundlage ist Ihre Einwilligung (Art. 6
-                        Abs. 1 lit. a DSGVO). Sie können sie jederzeit widerrufen: beim Haushaltsprofil und bei der
-                        Live-Erzeugung durch Abschalten der Freigabe, bei den Geräten in „Meine Angaben" durch
+                        Haushaltsprofil, die Live-Erzeugung, den Live-Netzbezug und die Geräte in „Meine Angaben"
+                        verarbeiten wir nur, wenn Sie das in der Integration freigeben; Rechtsgrundlage ist Ihre
+                        Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit widerrufen: beim
+                        Haushaltsprofil, bei der Live-Erzeugung und beim Live-Netzbezug durch Abschalten der Freigabe, bei den Geräten in „Meine Angaben" durch
                         Abschalten der Freigabe und Löschen der Geräte.
                     </p>
 
@@ -529,7 +557,7 @@
                     </p>
 
                     <p>
-                        Das Haushaltsprofil und die Werte der Live-Erzeugung löschen wir:
+                        Das Haushaltsprofil und die Werte der Live-Erzeugung und des Live-Netzbezugs löschen wir:
                     </p>
 
                     <ul class="list-disc space-y-2 pl-6">
@@ -542,10 +570,17 @@
                     </ul>
 
                     <p>
-                        Die Werte der Live-Erzeugung bewahren wir in jedem Fall höchstens 13 Monate auf. Die
-                        Verbindungsdaten speichern wir für die Dauer der Verbindung und löschen sie 30 Tage nach
-                        deren Ende. Was mit den Geräten in „Meine Angaben" geschieht, steht im gleichnamigen
-                        Absatz oben.
+                        Die Werte der Live-Erzeugung bewahren wir in jedem Fall höchstens 13 Monate auf, die Werte
+                        des Live-Netzbezugs höchstens [PLATZHALTER: Dauer der Aufbewahrung].
+                    </p>
+
+                    <p>
+                        Die Verbindungsdaten speichern wir für die Dauer der Verbindung und löschen sie 30 Tage nach
+                        deren Ende, also 30 Tage nach dem Trennen, nach 30 Tagen ohne Kontakt oder nach dem Ablauf
+                        nach 180 Tagen. Einzige Ausnahme: Ist unser Datendienst beim Ende der Verbindung nicht
+                        erreichbar, holen wir den Widerruf der Verbindung nach; bis dahin bleiben die
+                        Verbindungsdaten gespeichert. Was mit den Geräten in „Meine Angaben" geschieht, steht im
+                        gleichnamigen Absatz oben.
                     </p>
 
                     <p>
@@ -629,7 +664,7 @@
                       <li>Recht auf Berichtigung (Art. 16 DSGVO), Ergänzung oder Löschung (Art. 17 DSGVO)</li>
                       <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
                       <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</li>
-                      <li>Recht auf Widerruf einer zuvor gegebenen Einwilligung </li>
+                      <li>Recht auf Widerruf einer zuvor gegebenen Einwilligung (Art. 7 Abs. 3 DSGVO)</li>
                       <li>Recht auf Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
                       <li>Recht auf Bekanntgabe der Identität von Dritten, an welche Ihre personenbezogenen Daten übermittelt werden</li>
                       <li>Recht auf Beschwerde bei der österreichischen Datenschutzbehörde (Barichgasse 40-42, 1030 Wien, E-Mail: dsb@dsb.gv.at), wenn Sie der Meinung sind, dass die Verarbeitung Ihrer personenbezogenen Daten gegen das Datenschutzrecht verstößt oder Ihre datenschutzrechtlichen Ansprüche auf sonstige Weise verletzt wurden. Diesbezüglich verweisen wir auch auf die unter dem Link <%= link_to "https://www.dsb.gv.at", "https://www.dsb.gv.at", class: "text-green-700 underline hover:text-green-800", target: "_blank", rel: "noopener" %> abrufbare Homepage der Datenschutzbehörde</li>
