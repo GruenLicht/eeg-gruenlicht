@@ -304,7 +304,7 @@
                         „EEG GrünLicht". Die Nutzung ist freiwillig und für die Mitgliedschaft nicht nötig. Eine
                         Nutzung ohne bestehende Mitgliedschaft ist nicht möglich. Die Integration verbindet sich wie
                         die Mitglieder-App über unsere eigene Schnittstelle (api.eeg-gruenlicht.at) mit Ihrem
-                        Mitgliedskonto.
+                        Mitgliedskonto. Die Integration steuert keine Geräte.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Verbindung und Gerätebindung</h3>
@@ -313,59 +313,114 @@
                         Die Kopplung erfolgt wie bei der App über einen Kurzcode aus dem Mitgliederportal, der im
                         Portal bestätigt werden muss. Dabei erzeugt die Integration ein Schlüsselpaar. Der
                         <span class="font-medium text-slate-900">private Schlüssel bleibt in Ihrem Home
-                        Assistant</span>. An uns übermittelt und gespeichert werden für die Verbindung:
+                        Assistant</span>. An uns übermittelt und für die Verbindung gespeichert werden
+                        (Verbindungsdaten):
                     </p>
 
                     <ul class="list-disc space-y-2 pl-6">
                         <li>ein eigener Geräteschlüssel (der öffentliche Schlüssel)</li>
                         <li>die Gerätebezeichnung „Home Assistant (EEG GrünLicht &lt;Version&gt;)", damit Sie die
-                            Verbindung im Mitgliederportal wiedererkennen und jederzeit entziehen können</li>
-                        <li>der Zeitpunkt der letzten Abfrage</li>
+                            Verbindung im Mitgliederportal wiedererkennen und jederzeit trennen können</li>
+                        <li>der Beginn der Verbindung und der Zeitpunkt des letzten Kontakts</li>
+                        <li>die Version der Integration und welche Freigaben eingeschaltet sind</li>
                     </ul>
 
                     <p>
                         Über jede neue Verbindung informieren wir Sie per E-Mail. Die Integration meldet sich etwa
-                        alle 30 Minuten bei unserer Schnittstelle. Die Verbindung geht dabei immer von Ihrem Home
-                        Assistant aus.
+                        alle 30 Minuten bei unserer Schnittstelle. Bei jedem Start und einmal täglich meldet sie
+                        dabei ihre Version, welche Freigaben eingeschaltet sind und dass sie keine Geräte steuert.
+                        Die Verbindung geht immer von Ihrem Home Assistant aus.
+                    </p>
+
+                    <p>
+                        Eine Verbindung endet, wenn Sie sie trennen, wenn sich Ihr Home Assistant 30 Tage lang nicht
+                        bei uns gemeldet hat, spätestens aber 180 Tage nach dem Verbinden. Durch die Nutzung
+                        verlängert sie sich nicht.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Abgerufene Daten</h3>
 
                     <p>
-                        Home Assistant lädt nur die Daten Ihres eigenen Mitgliedskontos, zum Beispiel zugeordnete
-                        Energiegemeinschaft, Mitgliedsnummer, Rolle und Zählpunkte. Standardmäßig lädt Home Assistant
-                        auch die Viertelstundenwerte Ihrer Zählpunkte, zum Beispiel für das Energie-Dashboard. Diesen
-                        Import können Sie in den Einstellungen der Integration jederzeit abschalten.
+                        Home Assistant lädt nur Daten Ihres eigenen Mitgliedskontos und Summenwerte der
+                        Gemeinschaft:
+                    </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>Angaben zu Ihrem Konto, zum Beispiel zugeordnete Energiegemeinschaft, Mitgliedsnummer,
+                            Rolle und Zählpunkte</li>
+                        <li>Tageswerte Ihres Kontos</li>
+                        <li>Tagessummen der gesamten Energiegemeinschaft, ohne Bezug auf einzelne Mitglieder</li>
+                        <li>standardmäßig die Viertelstundenwerte Ihrer Zählpunkte, zum Beispiel für das
+                            Energie-Dashboard; diesen Import können Sie in den Einstellungen der Integration
+                            jederzeit abschalten</li>
+                    </ul>
+
+                    <p>
+                        Zusätzlich können Sie die Überschuss-Vorschau einschalten; sie ist standardmäßig
+                        ausgeschaltet. Ist sie eingeschaltet, ruft Home Assistant alle 15 Minuten eine Vorschau ab.
+                        Sie enthält nur Summen der gesamten Energiegemeinschaft und keine Werte einzelner
+                        Mitglieder.
                     </p>
 
                     <p>
-                        Diese Daten bleiben in Ihrem Home Assistant, den Sie selbst betreiben.
+                        Alle abgerufenen Daten bleiben in Ihrem Home Assistant, den Sie selbst betreiben. Wir
+                        erhalten dabei nur die Abfrage.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Haushaltsprofil (nur mit Ihrer Freigabe)</h3>
 
                     <p>
-                        Damit wir Ihnen individuellere Angebote machen können, können Sie uns freiwillig ein
-                        Haushaltsprofil melden. Die Meldung ist standardmäßig ausgeschaltet. Sie erfolgt nur, wenn
-                        Sie sie in der Integration ausdrücklich freigeben. Das Haushaltsprofil umfasst:
+                        Sie können uns freiwillig ein Haushaltsprofil melden. Wir verwenden es für individuellere
+                        Angebote der EEG und für die Gestaltung der EEG-Tarife. Die Meldung ist standardmäßig
+                        ausgeschaltet. Sie erfolgt nur, wenn Sie sie in der Integration ausdrücklich freigeben. Das
+                        Haushaltsprofil umfasst:
                     </p>
 
                     <ul class="list-disc space-y-2 pl-6">
                         <li>Gerätetyp, Hersteller und Modell der Geräte, die Sie für die Meldung auswählen (z. B.
-                            Wechselrichter, Batterie, Wärmepumpe, Wallbox, Elektroauto, Zähler), sowie den Namen der
-                            Home-Assistant-Integration, über die das Gerät eingebunden ist</li>
+                            Wechselrichter, Batterie, Wärmepumpe, Klimaanlage, Wallbox, Elektroauto, Zähler), sowie
+                            den Namen der Home-Assistant-Integration, über die das Gerät eingebunden ist</li>
                         <li>Kennwerte wie die Batteriekapazität</li>
                         <li>Ihre Angaben aus dem Einrichtungsdialog: die Leistung von PV-Anlage, Wärmepumpe und
-                            Wallbox, ob Sie ein Elektroauto haben, Lieferant, Produkt und Art des Tarifs für
-                            Strombezug und Einspeisung sowie Ihre Anmerkungen</li>
+                            Wallbox, ob Sie ein Elektroauto haben, Ihren Stromlieferanten mit Produkt und Tarifart,
+                            den Abnehmer Ihrer Einspeisung mit dem Einspeisetarif sowie Ihre Anmerkungen</li>
                         <li>den Zeitpunkt Ihrer Freigabe, die Version der Integration und den Zweck der Meldung</li>
                     </ul>
 
                     <p>
-                        <span class="font-medium text-slate-900">Messwerte und Seriennummern werden nie
-                        übertragen.</span> Das Haushaltsprofil wird einmal täglich aktualisiert. Einsehen dürfen es
-                        der Vorstand der Energiegemeinschaft und vom Vorstand beauftragte Entwickler, soweit sie ein
-                        konkretes Angebot umsetzen.
+                        <span class="font-medium text-slate-900">Messwerte, Gerätenamen und Seriennummern werden
+                        nie übertragen.</span> Das Haushaltsprofil wird einmal täglich aktualisiert. Einsehen
+                        dürfen es der Vorstand der Energiegemeinschaft und vom Vorstand beauftragte Entwickler,
+                        soweit sie ein konkretes Angebot umsetzen. Zusätzlich sehen die Administratoren der
+                        Mitgliederverwaltung (ausschließlich Mitglieder des Vorstands) in einer Auswertung der
+                        Tarife je Mitglied Lieferant und Produkt sowie Abnehmer und Einspeisetarif.
+                    </p>
+
+                    <p>
+                        Haben Sie das Haushaltsprofil bereits mit einer früheren Version der Integration
+                        freigegeben, gilt für Sie weiterhin der bisherige Zweck, individuellere Angebote der EEG,
+                        und Ihre Angaben sind von der Auswertung der Tarife ausgenommen. Das ändert sich erst, wenn
+                        Sie die Freigabe in der Integration neu bestätigen.
+                    </p>
+
+                    <h3 class="pt-2 font-medium text-slate-900">Live-Erzeugung teilen (nur mit Ihrer Einwilligung)</h3>
+
+                    <p>
+                        Mit der Freigabe „Live-Erzeugung teilen" übermitteln Sie uns die Erzeugung Ihrer
+                        PV-Anlage. Damit können wir die Erzeugung in der Gemeinschaft besser schätzen und
+                        vorhersagen. Die Übermittlung erfolgt nur mit Ihrer ausdrücklichen Einwilligung; den
+                        Zeitpunkt der Einwilligung speichern wir. Übermittelt werden:
+                    </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>je Viertelstunde der Mittelwert der Leistung Ihrer PV-Anlage</li>
+                        <li>die Größe Ihrer PV-Anlage in kWp</li>
+                    </ul>
+
+                    <p>
+                        Verbrauchswerte und Werte aus der Zeit vor Ihrer Einwilligung werden nicht übermittelt. Wir
+                        verwenden die Werte nur als Summe aller teilnehmenden Anlagen und bewahren sie 13 Monate
+                        auf. Wann wir sie außerdem löschen, steht unter „Widerruf, Speicherdauer und Löschung".
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Geräte in „Meine Angaben"</h3>
@@ -382,8 +437,16 @@
                     <p>
                         Schalten Sie die Freigabe ab, werden die Geräte nicht mehr aktualisiert. Noch nicht
                         übernommene Vorschläge aus Home Assistant werden dabei gelöscht; Ihre eigenen Angaben
-                        bleiben. Die Geräte bleiben in „Meine Angaben", bis Sie sie dort löschen. Das können Sie
-                        jederzeit selbst tun.
+                        bleiben. Trennen Sie die Verbindung, ziehen wir offene Vorschläge ebenfalls zurück. Mit dem
+                        Ende der Verbindung (durch Trennen, nach 30 Tagen ohne Kontakt oder mit Ablauf nach 180
+                        Tagen) oder dem Ende Ihrer Mitgliedschaft endet auch diese Freigabe. Die Geräte bleiben in
+                        „Meine Angaben", werden aber nicht mehr aktualisiert. Sie können sie dort jederzeit selbst
+                        ändern oder löschen.
+                    </p>
+
+                    <p>
+                        Für Stellvertreter-Konten, also Konten, mit denen jemand stellvertretend für ein Mitglied
+                        angemeldet ist, nimmt unsere Schnittstelle keine Gerätemeldungen an.
                     </p>
 
                     <p>
@@ -395,6 +458,15 @@
                         ausschließlich Mitglieder des Vorstands. Ändern oder löschen können sie die Geräte nicht.
                         Jedes Öffnen wird protokolliert, wie unter „EEG-Assistent (KI)" im Abschnitt
                         <span class="font-medium text-slate-900">„Mitglieder-App ‚EEG GrünLicht'"</span> beschrieben.
+                    </p>
+
+                    <h3 class="pt-2 font-medium text-slate-900">Was nur in Ihrem Home Assistant bleibt</h3>
+
+                    <p>
+                        Seriennummern Ihrer Geräte nutzt die Integration nur in Ihrem Home Assistant, um doppelt
+                        eingebundene Geräte zu erkennen; sie werden nicht an uns übermittelt. Eine Diagnose-Datei
+                        laden Sie bei Bedarf selbst in Home Assistant herunter; die Integration überträgt sie nicht
+                        an uns.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Sichtbarkeit in der Mitgliederverwaltung</h3>
@@ -409,9 +481,14 @@
                         <li>die Version der Integration</li>
                         <li>den Zeitpunkt des letzten Kontakts</li>
                         <li>welche Freigaben eingeschaltet sind: Viertelstundenwerte, Haushaltsprofil (samt Datum
-                            der letzten Meldung) und Geräte in „Meine Angaben"</li>
-                        <li>ob die Anlage über die Integration steuerbar ist, sofern die Integration das meldet</li>
+                            der letzten Meldung), Geräte in „Meine Angaben", Live-Erzeugung und
+                            Überschuss-Vorschau</li>
+                        <li>die Meldung der Integration, dass sie keine Geräte steuert</li>
                     </ul>
+
+                    <p>
+                        Nach dem Trennen ist eine Verbindung in der Mitgliederverwaltung nicht mehr sichtbar.
+                    </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Protokolldaten</h3>
 
@@ -421,41 +498,58 @@
                         <span class="font-medium text-slate-900">„Mitglieder-App ‚EEG GrünLicht'"</span>.
                     </p>
 
-                    <h3 class="pt-2 font-medium text-slate-900">Kein Tracking</h3>
+                    <h3 class="pt-2 font-medium text-slate-900">Kein Tracking, keine Weitergabe</h3>
 
                     <p>
                         Die Integration enthält keine Analyse-, Tracking- oder Werbefunktionen und bindet keine
-                        Dienste Dritter ein.
+                        Dienste Dritter ein. Daten aus der Integration geben wir nicht an Dritte weiter.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Rechtsgrundlage</h3>
 
                     <p>
-                        Die Verbindung und der Abruf Ihrer eigenen Daten erfolgen zur Erfüllung des
-                        Mitgliedschaftsverhältnisses (Art. 6 Abs. 1 lit. b DSGVO) sowie aus berechtigtem Interesse an
-                        einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Die Anzeige des Verbindungsstatus in der
-                        Mitgliederverwaltung dient der Betreuung der Mitglieder und dem Betrieb der Integration
-                        (Art. 6 Abs. 1 lit. f DSGVO). Das Haushaltsprofil und die Geräte in „Meine Angaben"
-                        verarbeiten wir nur, wenn Sie das in der Integration freigeben; Rechtsgrundlage ist Ihre
-                        Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit widerrufen: beim
-                        Haushaltsprofil durch Abschalten der Meldung, bei den Geräten in „Meine Angaben" durch
+                        Die Verbindung und der Abruf Ihrer eigenen Daten, der Tagessummen der Gemeinschaft und der
+                        Überschuss-Vorschau erfolgen zur Erfüllung des Mitgliedschaftsverhältnisses (Art. 6 Abs. 1
+                        lit. b DSGVO) sowie aus berechtigtem Interesse an einem sicheren Betrieb (Art. 6 Abs. 1
+                        lit. f DSGVO). Die Anzeige des Verbindungsstatus in der Mitgliederverwaltung dient der
+                        Betreuung der Mitglieder und dem Betrieb der Integration (Art. 6 Abs. 1 lit. f DSGVO). Das
+                        Haushaltsprofil, die Live-Erzeugung und die Geräte in „Meine Angaben" verarbeiten wir nur,
+                        wenn Sie das in der Integration freigeben; Rechtsgrundlage ist Ihre Einwilligung (Art. 6
+                        Abs. 1 lit. a DSGVO). Sie können sie jederzeit widerrufen: beim Haushaltsprofil und bei der
+                        Live-Erzeugung durch Abschalten der Freigabe, bei den Geräten in „Meine Angaben" durch
                         Abschalten der Freigabe und Löschen der Geräte.
                     </p>
 
-                    <h3 class="pt-2 font-medium text-slate-900">Widerruf und Löschung</h3>
+                    <h3 class="pt-2 font-medium text-slate-900">Widerruf, Speicherdauer und Löschung</h3>
 
                     <p>
                         Die Freigaben können Sie in den Einstellungen der Integration jederzeit einzeln abschalten.
-                        Schalten Sie die Meldung des Haushaltsprofils ab, löschen wir Ihr Haushaltsprofil. Wenn Sie
-                        die Integration entfernen, löscht Home Assistant zuerst das Haushaltsprofil bei uns und
-                        meldet dann die Verbindung ab. Die Verbindung können Sie außerdem jederzeit im
-                        Mitgliederportal unter den verbundenen Geräten entziehen.
+                        Die Verbindung können Sie jederzeit im Mitgliederportal unter den verbundenen Geräten
+                        trennen oder die Integration in Home Assistant entfernen.
                     </p>
 
                     <p>
-                        Ein bereits gemeldetes Haushaltsprofil bleibt gespeichert, wenn Sie nur die Verbindung im
-                        Mitgliederportal entziehen oder wenn Home Assistant unsere Schnittstelle beim Entfernen der
-                        Integration nicht erreicht. Die Löschung Ihrer Daten können Sie jederzeit unter
+                        Das Haushaltsprofil und die Werte der Live-Erzeugung löschen wir:
+                    </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>wenn Sie die jeweilige Freigabe abschalten</li>
+                        <li>sofort, wenn Sie die Verbindung im Mitgliederportal trennen oder die Integration
+                            entfernen</li>
+                        <li>wenn sich Ihr Home Assistant 30 Tage lang nicht gemeldet hat</li>
+                        <li>wenn die Verbindung 180 Tage nach dem Verbinden abläuft</li>
+                        <li>wenn Sie keinen aktiven Zählpunkt mehr in der Energiegemeinschaft haben</li>
+                    </ul>
+
+                    <p>
+                        Die Werte der Live-Erzeugung bewahren wir in jedem Fall höchstens 13 Monate auf. Die
+                        Verbindungsdaten speichern wir für die Dauer der Verbindung und löschen sie 30 Tage nach
+                        deren Ende. Was mit den Geräten in „Meine Angaben" geschieht, steht im gleichnamigen
+                        Absatz oben.
+                    </p>
+
+                    <p>
+                        Die Löschung Ihrer Daten können Sie jederzeit unter
                         <%= mail_to "office@eeg-gruenlicht.at", "office@eeg-gruenlicht.at", class: "text-green-700 hover:text-green-800" %>
                         verlangen.
                     </p>
@@ -552,7 +646,7 @@
                     </p>
 
                     <p>
-                        Stand: November 2026
+                        Stand: Dezember 2026
                     </p>
                 </div>
             </section>
