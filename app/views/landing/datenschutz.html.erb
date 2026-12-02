@@ -104,15 +104,17 @@
                 <div class="mt-5 space-y-4 leading-7">
                     <p>
                         Die App richtet sich ausschließlich an Mitglieder der Energiegemeinschaft. Eine Nutzung ohne
-                        bestehende Mitgliedschaft ist nicht möglich. Die App spricht nur mit unserer eigenen Schnittstelle
-                        (api.eeg-gruenlicht.at) und unserer Mitgliederverwaltung.
+                        bestehende Mitgliedschaft ist nicht möglich. Ihre Daten erhält die App nur von unserer eigenen
+                        Schnittstelle (api.eeg-gruenlicht.at) und unserer Mitgliederverwaltung. Welche weiteren Dienste
+                        eingebunden sind, steht unter „Kein Tracking, eingebundene Dienste".
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Anmeldung und Gerätebindung</h3>
 
                     <p>
                         Die Anmeldung erfolgt über einen QR-Code oder einen Kurzcode aus dem Mitgliederportal, der im Portal
-                        bestätigt werden muss, oder über einen Link, den wir an die bei uns hinterlegte E-Mail-Adresse senden.
+                        bestätigt werden muss, über einen Link, den wir an die bei uns hinterlegte E-Mail-Adresse senden,
+                        oder mit E-Mail-Adresse und Passwort des Mitgliederportals.
                         Dabei erzeugt die App auf Ihrem Gerät ein Schlüsselpaar. Der
                         <span class="font-medium text-slate-900">private Schlüssel verlässt den Sicherheitschip Ihres
                         Geräts niemals</span>. An uns übermittelt und gespeichert werden ausschließlich:
@@ -125,6 +127,13 @@
                         <li>sowie die zuletzt verwendete App-Version und Plattform (zum Beispiel „1.2.2 (30)",
                             „iOS 18.1"), damit wir sehen, welche Versionen im Einsatz sind</li>
                     </ul>
+
+                    <p>
+                        Melden Sie sich mit E-Mail-Adresse und Passwort an, gibt die App beides einmalig an unsere
+                        Schnittstelle weiter, die es von der Mitgliederverwaltung prüfen lässt. Die App speichert das
+                        Passwort nicht, und es wird nirgends protokolliert. Zum Schutz gegen das Durchprobieren von
+                        Passwörtern begrenzen wir die Zahl der Anmeldeversuche je E-Mail-Adresse und je IP-Adresse.
+                    </p>
 
                     <p>
                         Über jede neue Verbindung informieren wir Sie per E-Mail.
@@ -166,6 +175,82 @@
                         Teilnahmefaktors übermitteln wir an den Netzbetreiber.
                     </p>
 
+                    <h3 class="pt-2 font-medium text-slate-900">Hinweise der Energiegemeinschaft und Erinnerungen</h3>
+
+                    <p>
+                        Die App zeigt Hinweise Ihrer Energiegemeinschaft an: kurze redaktionelle Texte ohne
+                        personenbezogene Daten. Sie ruft die Hinweise mit Ihrer bestehenden Sitzung ab, damit unsere
+                        Schnittstelle Ihnen die Hinweise Ihrer eigenen Energiegemeinschaft zuordnen kann. Auf Ihrem
+                        Gerät speichert die App dazu nur:
+                    </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>welche Hinweise Sie geschlossen haben</li>
+                        <li>Ihre Einstellungen unter „Mein Konto › Mitteilungen" (Push-Mitteilungen, Erinnerungen,
+                            Markierung am App-Symbol)</li>
+                        <li>geplante Erinnerungen</li>
+                        <li>wann Sie bei noch offenen Angaben „Nicht jetzt" gewählt haben</li>
+                    </ul>
+
+                    <p>
+                        Diese Daten verlassen Ihr Gerät nicht; beim Abmelden löscht die App sie. Erinnerungen und die
+                        Zahl am App-Symbol entstehen auf Ihrem Gerät. Dafür fragt die App nach der Erlaubnis, Mitteilungen
+                        anzuzeigen, auf Android außerdem nach der Berechtigung, Erinnerungen nach einem Neustart des
+                        Geräts neu zu planen.
+                    </p>
+
+                    <h3 class="pt-2 font-medium text-slate-900">Push-Mitteilungen (nur mit Ihrer Einwilligung)</h3>
+
+                    <p>
+                        Push-Mitteilungen erhalten Sie nur, wenn Sie sie in der App unter „Mein Konto › Mitteilungen"
+                        einschalten und im Betriebssystem erlauben. Sie dienen dazu, Ihnen Hinweise Ihrer
+                        Energiegemeinschaft zuzustellen. Dafür speichern wir je Gerät:
+                    </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>das Push-Token, eine Kennung, über die Apple bzw. Google Ihr Gerät erreicht</li>
+                        <li>die Plattform (iOS oder Android), bei iPhones auch die Apple-Umgebung</li>
+                        <li>den Bezug zur Geräteverbindung und zu Ihrem Mitgliedskonto</li>
+                        <li>den Zeitpunkt, zu dem Sie Push-Mitteilungen eingeschaltet haben</li>
+                    </ul>
+
+                    <p>
+                        Zugestellt werden die Mitteilungen über den Apple Push Notification service (iPhone) bzw.
+                        Firebase Cloud Messaging von Google (Android). Apple bzw. Google erhalten dabei das Push-Token,
+                        Titel und Kurztext der Mitteilung und die Kennung des Hinweises. Der Inhalt ist für alle
+                        Mitglieder einer Energiegemeinschaft gleich und enthält keine Energiedaten und keine Namen.
+                    </p>
+
+                    <p>
+                        Dabei können Daten in die USA übermittelt werden. Google LLC ist nach dem EU-US Data Privacy
+                        Framework zertifiziert (Stand: 2. Dezember 2026); für die Übermittlung gilt damit der
+                        Angemessenheitsbeschluss der Europäischen Kommission (Art. 45 DSGVO). Apple ist nicht nach dem
+                        Data Privacy Framework zertifiziert; für Übermittlungen aus dem Europäischen Wirtschaftsraum in
+                        die USA verwendet Apple nach eigenen Angaben Standardvertragsklauseln der Europäischen
+                        Kommission (Art. 46 Abs. 2 lit. c DSGVO).
+                    </p>
+
+                    <p>
+                        Auf dem iPhone ist kein Dienst von Google eingebunden. Auf Android enthält die App die
+                        Bibliothek von Firebase. Sie nimmt erst Kontakt zu Google auf und legt erst dann eine
+                        Installationskennung an, wenn Sie Push-Mitteilungen einschalten. Analysefunktionen von Firebase
+                        sind nicht enthalten.
+                    </p>
+
+                    <p>
+                        Wir führen keine Zustell- oder Öffnungsstatistik. Je Hinweis und Gerät vermerken wir nur, dass er
+                        zugestellt wurde, mit einem Hashwert des Push-Tokens statt des Tokens selbst, und löschen diesen
+                        Vermerk nach 30 Tagen. Unsere Protokolle enthalten dazu nur Zahlen.
+                    </p>
+
+                    <p>
+                        Das Push-Token löschen wir, wenn Sie Push-Mitteilungen in der App ausschalten, wenn Sie sich
+                        abmelden oder das Gerät trennen, wenn die App 30 Tage lang nicht genutzt wurde, spätestens 180
+                        Tage nach dem Koppeln, bei Ihrem Austritt aus der Energiegemeinschaft und sobald Apple oder
+                        Google es als ungültig melden. Auf Android löscht die App das Token beim Ausschalten auch bei
+                        Google.
+                    </p>
+
                     <h3 class="pt-2 font-medium text-slate-900">EEG-Assistent (KI)</h3>
 
                     <p>
@@ -182,7 +267,8 @@
                         <li>Für die Antworten nutzt der Assistent Ihre Stamm- und Energiedaten, Summenwerte der
                             Gemeinschaft und – falls Sie welche gemacht haben – Ihre Angaben unter „Meine Angaben". Dazu
                             gehören auch Geräte, die Sie über die Home-Assistant-Integration für „Meine Angaben"
-                            freigegeben haben.</li>
+                            freigegeben haben. Ihre Angaben zu Stromlieferant und Einspeisung sieht der Assistent
+                            nicht.</li>
                         <li>Die Unterhaltung wird nicht auf Ihrem Gerät gespeichert und ist beim Verlassen des
                             Assistenten bzw. beim Abmelden weg. Die Nutzung des Assistenten protokollieren wir
                             pseudonymisiert und ohne Inhalte der Fragen und Antworten.</li>
@@ -217,6 +303,24 @@
                     <p>
                         Antworten eines Sprachmodells können Fehler enthalten. Bitte prüfen Sie wichtige Angaben, etwa
                         zu Beträgen, anhand Ihrer Rechnung.
+                    </p>
+
+                    <h3 class="pt-2 font-medium text-slate-900">Stromlieferant und Einspeisung in „Meine Angaben"</h3>
+
+                    <p>
+                        Unter „Meine Angaben" können Sie freiwillig angeben, von wem Sie Strom beziehen und an wen Sie
+                        einspeisen: jeweils Firma, Tarif, Art des Tarifs und eine Notiz. Außerdem können Sie „Nicht mehr
+                        fragen" wählen. Wir verwenden diese Angaben für individuellere Angebote der EEG und für die
+                        Gestaltung der EEG-Tarife.
+                    </p>
+
+                    <p>
+                        Die Angaben werden wie Ihre übrigen Angaben unter „Meine Angaben" gespeichert, mit Herkunft (App
+                        oder Mitgliederportal) und Zeitpunkt, und Sie können sie jederzeit ändern oder löschen. Die
+                        Energiegemeinschaft kann einzelne Angaben als erwünscht kennzeichnen; die App weist Sie dann
+                        darauf hin. Die Angaben bleiben trotzdem freiwillig. Wer den Inhalt sieht, steht oben unter
+                        „EEG-Assistent (KI)". [PLATZHALTER: Erscheinen diese Angaben zusätzlich in der Auswertung der
+                        Tarife für die Administratoren, wie beim Haushaltsprofil der Home-Assistant-Integration?]
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Kamera</h3>
@@ -256,17 +360,27 @@
 
                     <p>
                         Beim Zugriff auf unsere Schnittstelle werden aus Sicherheitsgründen technische Daten (IP-Adresse,
-                        Zeitpunkt und Art des Zugriffs) protokolliert, ohne Inhalte. Die Protokolldaten werden nach
-                        30 Tagen automatisch gelöscht. Rechtsgrundlage ist unser berechtigtes Interesse an einem
+                        Zeitpunkt und Art des Zugriffs) protokolliert, ohne Inhalte. Bei der Anmeldung vermerken wir
+                        außerdem den Anmeldeweg (Code, Link oder Passwort) und das Ergebnis, nie das Passwort. Die
+                        Protokolldaten werden nach 30 Tagen automatisch gelöscht. Rechtsgrundlage ist unser berechtigtes Interesse an einem
                         sicheren Betrieb gemäß Art. 6 Abs. 1 lit. f DSGVO.
                     </p>
 
-                    <h3 class="pt-2 font-medium text-slate-900">Kein Tracking</h3>
+                    <h3 class="pt-2 font-medium text-slate-900">Kein Tracking, eingebundene Dienste</h3>
 
                     <p>
-                        Die App enthält keine Analyse-, Tracking- oder Werbefunktionen und bindet keine Dienste Dritter ein.
-                        Auch der EEG-Assistent nutzt keine externen KI-Dienste.
+                        Die App enthält keine Analyse-, Tracking- oder Werbefunktionen. Auch der EEG-Assistent nutzt
+                        keine externen KI-Dienste. Eingebunden sind nur:
                     </p>
+
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>Apple (Apple Push Notification service) und Google (Firebase Cloud Messaging), ausschließlich
+                            für Push-Mitteilungen und nur, wenn Sie diese einschalten (siehe „Push-Mitteilungen")</li>
+                        <li>[PLATZHALTER: Wetterdaten – welcher Anbieter, ruft die App sie selbst ab oder unsere
+                            Schnittstelle, und was erhält der Anbieter (z. B. IP-Adresse, Ort)?]</li>
+                        <li>[PLATZHALTER: Dienst zur Auflösung der Serveradresse – welcher Anbieter, und was erhält
+                            er?]</li>
+                    </ul>
 
                     <h3 class="pt-2 font-medium text-slate-900">Rechtsgrundlage</h3>
 
@@ -278,7 +392,13 @@
                         sieht Ihre Angaben, um Sie zu betreuen und zu beraten; auch dafür ist Ihre Einwilligung die
                         Rechtsgrundlage. Die Anzeige des Verbindungsstatus der App in der Mitgliederverwaltung dient
                         der Betreuung der Mitglieder, das Zugriffsprotokoll zu „Meine Angaben" der Nachvollziehbarkeit
-                        der Zugriffe (jeweils Art. 6 Abs. 1 lit. f DSGVO).
+                        der Zugriffe (jeweils Art. 6 Abs. 1 lit. f DSGVO). Hinweise der Energiegemeinschaft zeigt die App
+                        zur Erfüllung des Mitgliedschaftsverhältnisses an (Art. 6 Abs. 1 lit. b DSGVO). Push-Mitteilungen
+                        erhalten Sie nur mit Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie jederzeit durch
+                        Ausschalten in der App widerrufen können. Die Angaben zu Stromlieferant und Einspeisung sind Teil
+                        von „Meine Angaben" und beruhen ebenso auf Ihrer Einwilligung. Die Begrenzung der
+                        Anmeldeversuche und das Sicherheitsprotokoll dienen dem Schutz Ihres Kontos (Art. 6 Abs. 1 lit. f
+                        DSGVO).
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Speicherdauer und Löschung</h3>
@@ -288,7 +408,9 @@
                         abmelden, wenn sich die App 30 Tage lang nicht bei uns gemeldet hat, spätestens aber 180 Tage
                         nach dem Koppeln; durch die Nutzung verlängert sie sich nicht. Die Verbindungsdaten des Geräts
                         (öffentlicher Schlüssel, Gerätebezeichnung, App-Version und Plattform) löschen wir 30 Tage
-                        nach dem Ende der Gerätebindung.
+                        nach dem Ende der Gerätebindung. Wann wir Push-Tokens und die Vermerke über zugestellte
+                        Mitteilungen löschen, steht unter „Push-Mitteilungen". Was die App für Hinweise und Erinnerungen
+                        auf Ihrem Gerät speichert, löscht sie beim Abmelden.
                         „Meine Angaben" können Sie in der App jederzeit selbst löschen. Die Löschung Ihrer Daten können Sie
                         jederzeit unter
                         <%= mail_to "office@eeg-gruenlicht.at", "office@eeg-gruenlicht.at", class: "text-green-700 hover:text-green-800" %>
