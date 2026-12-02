@@ -50,3 +50,6 @@
 docker
 kubernetes
 tmp
+
+# Ignore local working notes
+/AGENTS.md
