@@ -316,11 +316,17 @@
 
                     <p>
                         Die Angaben werden wie Ihre übrigen Angaben unter „Meine Angaben" gespeichert, mit Herkunft (App
-                        oder Mitgliederportal) und Zeitpunkt, und Sie können sie jederzeit ändern oder löschen. Die
-                        Energiegemeinschaft kann einzelne Angaben als erwünscht kennzeichnen; die App weist Sie dann
-                        darauf hin. Die Angaben bleiben trotzdem freiwillig. Wer den Inhalt sieht, steht oben unter
-                        „EEG-Assistent (KI)". [PLATZHALTER: Erscheinen diese Angaben zusätzlich in der Auswertung der
-                        Tarife für die Administratoren, wie beim Haushaltsprofil der Home-Assistant-Integration?]
+                        oder Mitgliederportal) und Zeitpunkt, und Sie können sie in der App jederzeit ändern oder
+                        löschen. Die Energiegemeinschaft kann einzelne Angaben als erwünscht kennzeichnen; die App weist
+                        Sie dann darauf hin. Die Angaben bleiben trotzdem freiwillig.
+                    </p>
+
+                    <p>
+                        In der Mitgliederverwaltung werden diese Angaben genauso behandelt wie Ihre übrigen Angaben unter
+                        „Meine Angaben": Wer was sieht und wie Zugriffe protokolliert werden, steht oben unter
+                        „EEG-Assistent (KI)". In der Auswertung der Tarife, die der Vorstand aus den Meldungen der
+                        Home-Assistant-Integration erstellt, erscheinen sie nicht. Im Mitgliederportal sind diese Angaben
+                        vorerst nicht zu sehen; „Alle Angaben löschen" im Mitgliederportal löscht sie aber mit.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Kamera</h3>
@@ -376,10 +382,21 @@
                     <ul class="list-disc space-y-2 pl-6">
                         <li>Apple (Apple Push Notification service) und Google (Firebase Cloud Messaging), ausschließlich
                             für Push-Mitteilungen und nur, wenn Sie diese einschalten (siehe „Push-Mitteilungen")</li>
-                        <li>[PLATZHALTER: Wetterdaten – welcher Anbieter, ruft die App sie selbst ab oder unsere
-                            Schnittstelle, und was erhält der Anbieter (z. B. IP-Adresse, Ort)?]</li>
-                        <li>[PLATZHALTER: Dienst zur Auflösung der Serveradresse – welcher Anbieter, und was erhält
-                            er?]</li>
+                        <li>Open-Meteo (api.open-meteo.com) für das aktuelle Wetter unter „EEG live": Die App ruft es
+                            selbst ab, wenn Sie „EEG live" öffnen oder aktualisieren, ohne Schlüssel und ohne Konto, und
+                            hält das Ergebnis 15 Minuten im Speicher. Übermittelt werden die IP-Adresse Ihres Geräts und
+                            die fest in der App hinterlegten Koordinaten von Bad Vöslau, kein Standort Ihres Geräts, keine
+                            Mitgliedsdaten und keine Kennung. Betreiber ist die OpenMeteo GmbH mit Sitz in der Schweiz.
+                            Nach ihren eigenen Angaben werden IP-Adressen nur aus technischen Gründen wie Wartung und
+                            Missbrauchsschutz erfasst, nicht mit Personen verknüpft, nicht an Dritte weitergegeben, und
+                            die Protokolle werden nach 90 Tagen gelöscht.</li>
+                        <li>der OYDID-Dienst des Vereins OwnYourData (oydid.ownyourdata.eu, Österreich): Über ihn prüft
+                            die App bei der Anmeldung und beim Aufbau der Verbindung zum Server anhand einer dezentralen
+                            Kennung (DID) die Echtheit unseres Servers und, beim Koppeln über den QR-Code, des
+                            Anmeldecodes. Übermittelt werden die IP-Adresse Ihres Geräts und die abgefragte Kennung des
+                            Servers bzw. des Mitgliederportals; diese Kennung ist für alle Mitglieder dieselbe und enthält
+                            keine Mitgliedsdaten. Gehostet wird der Dienst in Wien (Österreich) bei der netcup GmbH mit
+                            Sitz in Karlsruhe (Deutschland).</li>
                     </ul>
 
                     <h3 class="pt-2 font-medium text-slate-900">Rechtsgrundlage</h3>
