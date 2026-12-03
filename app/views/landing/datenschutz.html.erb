@@ -196,7 +196,12 @@
                         Diese Daten verlassen Ihr Gerät nicht; beim Abmelden löscht die App sie. Erinnerungen und die
                         Zahl am App-Symbol entstehen auf Ihrem Gerät. Dafür fragt die App nach der Erlaubnis, Mitteilungen
                         anzuzeigen, auf Android außerdem nach der Berechtigung, Erinnerungen nach einem Neustart des
-                        Geräts neu zu planen.
+                        Geräts neu zu planen. Mit den Push-Mitteilungen bringt die App auf Android weitere Berechtigungen
+                        mit, die Android ohne Rückfrage erteilt: Vibration (VIBRATE), Wachhalten des Geräts beim Empfang
+                        einer Mitteilung (WAKE_LOCK), Abfrage des Netzstatus (ACCESS_NETWORK_STATE) und Empfang von
+                        Mitteilungen über Firebase Cloud Messaging (com.google.android.c2dm.permission.RECEIVE). Sie
+                        stammen von Firebase und der Bibliothek für Mitteilungen und dienen nur dazu, Hinweise
+                        zuzustellen und anzuzeigen.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Push-Mitteilungen (nur mit Ihrer Einwilligung)</h3>
