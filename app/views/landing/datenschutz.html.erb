@@ -178,10 +178,12 @@
                     <h3 class="pt-2 font-medium text-slate-900">Hinweise der Energiegemeinschaft und Erinnerungen</h3>
 
                     <p>
-                        Die App zeigt Hinweise Ihrer Energiegemeinschaft an: kurze redaktionelle Texte ohne
-                        personenbezogene Daten. Sie ruft die Hinweise mit Ihrer bestehenden Sitzung ab, damit unsere
-                        Schnittstelle Ihnen die Hinweise Ihrer eigenen Energiegemeinschaft zuordnen kann. Auf Ihrem
-                        Gerät speichert die App dazu nur:
+                        Die App zeigt Hinweise Ihrer Energiegemeinschaft an. Allgemeine Hinweise sind kurze
+                        redaktionelle Texte ohne personenbezogene Daten und für alle Mitglieder gleich; daneben gibt es
+                        persönliche Hinweise (siehe „Persönliche Hinweise"). Die App ruft die Hinweise mit Ihrer
+                        bestehenden Sitzung ab, damit unsere Schnittstelle Ihnen die Hinweise Ihrer eigenen
+                        Energiegemeinschaft und die an Sie gerichteten Hinweise zuordnen kann. Auf Ihrem Gerät speichert
+                        die App dazu nur:
                     </p>
 
                     <ul class="list-disc space-y-2 pl-6">
@@ -193,7 +195,8 @@
                     </ul>
 
                     <p>
-                        Diese Daten verlassen Ihr Gerät nicht; beim Abmelden löscht die App sie. Erinnerungen und die
+                        Diese Daten verlassen Ihr Gerät nicht; beim Abmelden löscht die App sie. Titel und Text der
+                        Hinweise hält die App nur im Arbeitsspeicher, solange sie läuft. Erinnerungen und die
                         Zahl am App-Symbol entstehen auf Ihrem Gerät. Dafür fragt die App nach der Erlaubnis, Mitteilungen
                         anzuzeigen, auf Android außerdem nach der Berechtigung, Erinnerungen nach einem Neustart des
                         Geräts neu zu planen. Mit den Push-Mitteilungen bringt die App auf Android weitere Berechtigungen
@@ -202,6 +205,37 @@
                         Mitteilungen über Firebase Cloud Messaging (com.google.android.c2dm.permission.RECEIVE). Sie
                         stammen von Firebase und der Bibliothek für Mitteilungen und dienen nur dazu, Hinweise
                         zuzustellen und anzuzeigen.
+                    </p>
+
+                    <h3 class="pt-2 font-medium text-slate-900">Persönliche Hinweise</h3>
+
+                    <p>
+                        Der Vorstand kann einen Hinweis auch an einzelne Mitglieder richten, mit deren eigenen Werten.
+                        Ein Beispiel ist der Hinweis auf eine hohe Lastspitze: Lag Ihre höchste Viertelstunden-Leistung
+                        in einem Monat über einer Schwelle (standardmäßig 10 kW), können Sie nach Monatsende einen
+                        Hinweis mit Monat, Höhe und Zeitpunkt der Spitze erhalten.
+                    </p>
+
+                    <p>
+                        Solche Hinweise legt immer ein Administrator der Mitgliederverwaltung an – das sind
+                        ausschließlich Mitglieder des Vorstands – und gibt sie von Hand frei; einen automatischen Versand
+                        gibt es nicht. Ein persönlicher Hinweis erscheint nach der Anmeldung nur in der App des
+                        Mitglieds, an das er gerichtet ist, nicht im Mitgliederportal, und ist höchstens 62 Tage
+                        sichtbar. Erinnerungen auf dem Gerät gibt es für persönliche Hinweise nicht.
+                    </p>
+
+                    <p>
+                        Bei unserer Schnittstelle speichern wir dafür je Hinweis die Vorlage des Texts und je Empfänger
+                        den Bezug zu seinem Mitgliedskonto und die eingesetzten Werte (höchstens fünf kurze Angaben, beim
+                        Hinweis auf die Lastspitze Monat, Leistung in kW und Zeitpunkt). Die Werte stammen aus der
+                        Mitgliederverwaltung und sind dieselben, die Sie auf der Seite „Lastspitze" sehen.
+                    </p>
+
+                    <p>
+                        Bezug und Werte löschen wir 30 Tage nach dem Ende der Sichtbarkeit, sofort, wenn der Hinweis
+                        zurückgezogen wird, außerdem beim Ende Ihrer Mitgliedschaft und auf Ihren Löschantrag. Übrig
+                        bleibt die Vorlage ohne Bezug zu Mitgliedern, mit Zahlen dazu, wie viele Mitglieder den Hinweis
+                        erhalten haben und wie viele Push-Mitteilungen verschickt wurden.
                     </p>
 
                     <h3 class="pt-2 font-medium text-slate-900">Push-Mitteilungen (nur mit Ihrer Einwilligung)</h3>
@@ -222,8 +256,14 @@
                     <p>
                         Zugestellt werden die Mitteilungen über den Apple Push Notification service (iPhone) bzw.
                         Firebase Cloud Messaging von Google (Android). Apple bzw. Google erhalten dabei das Push-Token,
-                        Titel und Kurztext der Mitteilung und die Kennung des Hinweises. Der Inhalt ist für alle
-                        Mitglieder einer Energiegemeinschaft gleich und enthält keine Energiedaten und keine Namen.
+                        Titel und Kurztext der Mitteilung und eine Kennung. Bei allgemeinen Hinweisen sind Titel und
+                        Kurztext für alle Mitglieder einer Energiegemeinschaft gleich, die Kennung ist die des Hinweises,
+                        und der Inhalt enthält keine Energiedaten und keine Namen. Zu einem persönlichen Hinweis geht eine
+                        Push-Mitteilung nur an die Geräte der Empfänger. Sie trägt immer den festen Titel „EEG GrünLicht"
+                        und den festen Text „Neuer Hinweis deiner EEG", also weder den Titel des Hinweises noch Werte,
+                        Beträge oder Namen, und als Kennung eine zufällige, die für jeden Empfänger eine andere ist.
+                        Schon der Zeitpunkt einer solchen Push-Mitteilung kann allerdings darauf hindeuten, dass Sie zu
+                        den Empfängern eines persönlichen Hinweises gehören.
                     </p>
 
                     <p>
@@ -417,7 +457,10 @@
                         Rechtsgrundlage. Die Anzeige des Verbindungsstatus der App in der Mitgliederverwaltung dient
                         der Betreuung der Mitglieder, das Zugriffsprotokoll zu „Meine Angaben" der Nachvollziehbarkeit
                         der Zugriffe (jeweils Art. 6 Abs. 1 lit. f DSGVO). Hinweise der Energiegemeinschaft zeigt die App
-                        zur Erfüllung des Mitgliedschaftsverhältnisses an (Art. 6 Abs. 1 lit. b DSGVO). Push-Mitteilungen
+                        zur Erfüllung des Mitgliedschaftsverhältnisses an (Art. 6 Abs. 1 lit. b DSGVO). Persönliche
+                        Hinweise mit Ihren eigenen Werten, etwa zu Ihrer Lastspitze, richten wir aus unserem berechtigten
+                        Interesse an Sie, Mitglieder auf Auffälligkeiten in ihren eigenen Daten hinzuweisen und sie zu
+                        betreuen (Art. 6 Abs. 1 lit. f DSGVO). Push-Mitteilungen
                         erhalten Sie nur mit Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie jederzeit durch
                         Ausschalten in der App widerrufen können. Die Angaben zu Stromlieferant und Einspeisung sind Teil
                         von „Meine Angaben" und beruhen ebenso auf Ihrer Einwilligung. Die Begrenzung der
@@ -438,7 +481,8 @@
                         nach dem Koppeln; durch die Nutzung verlängert sie sich nicht. Die Verbindungsdaten des Geräts
                         (öffentlicher Schlüssel, Gerätebezeichnung, App-Version und Plattform) löschen wir 30 Tage
                         nach dem Ende der Gerätebindung. Wann wir Push-Tokens und die Vermerke über zugestellte
-                        Mitteilungen löschen, steht unter „Push-Mitteilungen". Was die App für Hinweise und Erinnerungen
+                        Mitteilungen löschen, steht unter „Push-Mitteilungen", wann wir Bezug und Werte persönlicher
+                        Hinweise löschen, unter „Persönliche Hinweise". Was die App für Hinweise und Erinnerungen
                         auf Ihrem Gerät speichert, löscht sie beim Abmelden.
                         „Meine Angaben" können Sie in der App jederzeit selbst löschen. Die Löschung Ihrer Daten können Sie
                         jederzeit unter
