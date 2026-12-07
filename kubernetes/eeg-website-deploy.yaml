@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: eeg-website
-        image: oydeu/eeg-gruenlicht:261207
+        image: oydeu/eeg-gruenlicht:261207b
         ports:
         - containerPort: 3000
         env:
