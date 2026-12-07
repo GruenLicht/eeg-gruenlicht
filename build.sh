@@ -87,7 +87,11 @@ else
 fi
 
 if $DOCKER_UPDATE; then
-    docker push $REPOSITORY/$CONTAINER:$TAG
+    if ! docker push $REPOSITORY/$CONTAINER:$TAG; then
+        printf "\nPush von %s/%s:%s fehlgeschlagen; das Image liegt lokal, erneut pushen mit:\n" "$REPOSITORY" "$CONTAINER" "$TAG"
+        printf "docker push %s/%s:%s\n" "$REPOSITORY" "$CONTAINER" "$TAG"
+        exit 1
+    fi
     printf "\npushed %s/%s:%s\n" "$REPOSITORY" "$CONTAINER" "$TAG"
     printf "naechster Schritt: Image im Cluster per 'set image' auf %s umstellen (kein apply, das ueberschreibt Umgebungswerte),\n" "$TAG"
     printf "danach den Tag in kubernetes/eeg-website-deploy.yaml nachziehen und committen\n"
