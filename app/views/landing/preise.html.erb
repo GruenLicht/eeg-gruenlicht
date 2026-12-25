@@ -1,6 +1,6 @@
 <% stand = eeg_preise %>
 <% content_for :title, "Strompreise" %>
-<% content_for :meta_description, "Aktuelle, künftige und bisherige Bezugs- und Einspeisepreise der EEG-GrünLicht-Energiegemeinschaften — derzeit #{energiepreis_kurz(stand)}, direkt aus der Abrechnung der EEG." %>
+<% content_for :meta_description, "Aktuelle, künftige und bisherige Bezugs- und Einspeisepreise der EEG Grünes-Licht-Bad-Vöslau — derzeit #{energiepreis_kurz(stand)}, direkt aus der Abrechnung der EEG." %>
 <% content_for :canonical_path, preise_path %>
 
 <section class="bg-white">
@@ -15,9 +15,7 @@
             </h1>
 
             <p class="mt-5 text-lg leading-8 text-slate-600">
-                Die drei Energiegemeinschaften werden als rechtlich und organisatorisch
-                eigenständige Vereine geführt. Die Preisgestaltung wird daher von jeder EEG
-                selbst beschlossen. Wir bemühen uns jedoch, die Konditionen in allen drei Energiegemeinschaften möglichst einheitlich zu gestalten.
+                Hier finden Sie die Bezugs- und Einspeisepreise der EEG Grünes-Licht-Bad-Vöslau.
             </p>
 
             <p class="mt-4 text-sm leading-7 text-slate-500">
@@ -29,16 +27,16 @@
             </p>
         </div>
 
-        <div class="mt-12 space-y-10">
-            <% stand.gemeinschaften.each do |eeg| %>
+        <div class="mt-12">
+            <% if (eeg = stand.gemeinschaft) %>
                 <% aktuell = eeg.aktuell %>
                 <section
-                    id="preise-<%= eeg.anker %>"
+                    id="preise-bad-voeslau"
                     class="scroll-mt-28 overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-sm"
                 >
                     <div class="border-b border-slate-200 bg-slate-50 px-6 py-5 sm:px-8">
                         <p class="text-sm font-medium text-green-700">
-                            Eigenständige Energiegemeinschaft<% if eeg.rc_number.present? %> · <%= eeg.rc_number %><% end %>
+                            Energiegemeinschaft · <%= eeg.rc_number %>
                         </p>
 
                         <h2 class="mt-1 text-xl font-semibold text-slate-900">
@@ -168,12 +166,12 @@
 
         <div class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 px-6 py-5 text-sm leading-7 text-slate-600">
             <p>
-                Die angeführten Preise beziehen sich auf die innerhalb der jeweiligen EEG
+                Die angeführten Preise beziehen sich auf die innerhalb der EEG
                 eingespeiste beziehungsweise bezogene Energie. Beim Strombezug aus der EEG gilt zusätzlich ein
                 ermäßigter Netz-Arbeitspreis; den übrigen Strom liefert wie bisher Ihr Stromlieferant zu seinem Preis.
                 Was eine kWh aus der Energiegemeinschaft insgesamt kostet, erklären wir in den
                 <%= link_to "häufigen Fragen", "/#faq-gesamtkosten", class: "font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800" %>.<br>
-                Änderungen der Preise werden von der jeweils zuständigen Energiegemeinschaft
+                Änderungen der Preise werden von der Energiegemeinschaft
                 beschlossen und vor ihrem Inkrafttreten bekannt gegeben.
             </p>
         </div>

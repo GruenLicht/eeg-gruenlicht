@@ -1,7 +1,7 @@
 ---
 title: "Unsere eigene, sparsame KI: die Technik hinter dem EEG-Assistenten"
 date: 2026-10-27
-updated: 2026-11-07
+updated: 2026-12-26
 author: Christoph Fabianek
 category: Digitales
 summary: "Der EEG-Assistent im Mitgliederportal läuft nicht in einem fernen Rechenzentrum, sondern auf einem sparsamen Rechner bei uns in Bad Vöslau — mit Strom aus unserer Energiegemeinschaft. Wir zeigen, welche Technik dahintersteckt und warum Ihre Daten dabei bei uns bleiben."
@@ -19,7 +19,7 @@ Die meisten KI-Chats laufen in riesigen Rechenzentren großer Konzerne, auf Taus
 Der EEG-Assistent läuft auf einem einzigen Rechner in unserem Technikschrank in Bad Vöslau: einem älteren Apple-Notebook mit M1-Chip (im Bild auf dem mittleren Boden), das damit ein zweites Leben bekommt. Darauf arbeitet ein frei verfügbares Sprachmodell — vollständig auf diesem Gerät, ohne Umweg über einen Cloud-Dienst.
 
 - **Sparsam:** Der M1-Chip ist auf geringen Stromverbrauch ausgelegt. Im Leerlauf braucht der Rechner nur wenige Watt, und auch beim Antworten liegt er weit unter einem Rechenzentrums-Server mit Grafikkarten, der mehrere Hundert Watt zieht.
-- **Mit Strom aus der Gemeinschaft:** Der Schrank bezieht seinen Strom über die EEG Grünes Licht Bad Vöslau/Sooß — wenn die Sonne scheint, also direkt von den Dächern unserer Mitglieder.
+- **Mit Strom aus der Gemeinschaft:** Der Schrank bezieht seinen Strom über unsere EEG — wenn die Sonne scheint, also direkt von den Dächern unserer Mitglieder.
 - **Regional:** Die Rechenarbeit für Ihre Fragen passiert hier in der Region, nicht auf einem anderen Kontinent.
 
 Der Preis dafür: Ein kleiner Rechner ist langsamer als ein Rechenzentrum. Einfache Fragen beantwortet der Assistent in einigen Sekunden, aufwendige können auch eine Minute oder länger dauern. Das Portal zeigt währenddessen an, wie lange er schon „denkt", und unter jeder Antwort die Antwortzeit.

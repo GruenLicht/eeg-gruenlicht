@@ -1,6 +1,7 @@
 ---
 title: "Der EEG-Assistent im Mitgliederportal: Fragen Sie Ihre eigenen Energiedaten"
 date: 2026-11-07
+updated: 2026-12-26
 author: Christoph Fabianek
 category: Digitales
 summary: "Der EEG-Assistent im Mitgliederportal ist eine KI, mit der Sie sich über Ihre eigenen Energiedaten unterhalten — betrieben auf einem eigenen Rechner in Bad Vöslau statt bei einem Cloud-Anbieter. Er rechnet aus, wie viel Strom aus der Gemeinschaft kam, wann Ihre Lastspitze war und was Sie das Netz 2027 kostet, und merkt sich auf Wunsch, was Sie ihm über Ihren Haushalt erzählen."
@@ -165,7 +166,7 @@ Die Viertelstundenwerte kommen mit einigen Tagen Verzögerung vom Netzbetreiber;
 Die Preise ab 2027 legt die E-Control in einer Tarifverordnung fest, die derzeit erst als Entwurf vorliegt. Alle Euro-Beträge zur Lastspitze und zu den Netzkosten 2027 können sich also noch ändern.
 
 **Senkt mein Strom aus der Gemeinschaft die Lastspitze?**
-Nein, bei regionalen Gemeinschaften wie unseren nicht. Ermäßigt wird nur der Arbeitspreis. Anders ist es mit einer eigenen PV-Anlage: Was sie gerade erzeugt und Sie direkt verbrauchen, beziehen Sie nicht aus dem Netz — das senkt auch Ihre gemessene Spitze, solange die Sonne scheint.
+Nein, bei regionalen Gemeinschaften wie unserer nicht. Ermäßigt wird nur der Arbeitspreis. Anders ist es mit einer eigenen PV-Anlage: Was sie gerade erzeugt und Sie direkt verbrauchen, beziehen Sie nicht aus dem Netz — das senkt auch Ihre gemessene Spitze, solange die Sonne scheint.
 
 **Muss ich dem Assistenten etwas über meinen Haushalt erzählen?**
 Nein. Gespeichert wird nur, was Sie ausdrücklich speichern lassen. Ohne Angaben fragt der Assistent eben nach, wenn er etwas wissen muss.

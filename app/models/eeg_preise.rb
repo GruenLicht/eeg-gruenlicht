@@ -1,7 +1,7 @@
 require "net/http"
 require "json"
 
-# Energiepreise der drei Energiegemeinschaften, direkt aus der EEG-Abrechnung.
+# Energiepreise der EEG Grünes-Licht-Bad-Vöslau, direkt aus der EEG-Abrechnung.
 #
 # Maßgeblich ist der Preis, mit dem die Abrechnung die Rechnungen erstellt. Die
 # Website übernimmt ihn von der öffentlichen Schnittstelle
@@ -10,6 +10,10 @@ require "json"
 #
 # und setzt ihn serverseitig ins HTML (Startseite, FAQ, /preise, Blog), damit
 # auch der EEG-Assistent und Suchmaschinen den aktuellen Preis lesen.
+#
+# Die Schnittstelle kann weitere Energiegemeinschaften liefern. Die Website
+# übernimmt nur die mit der Kennung RC_NUMMER; fehlt sie in der Antwort, gilt
+# diese als ungültig und der bisherige Stand bleibt.
 #
 # Zwischenspeicher: 10 min im Prozess. Ist die Schnittstelle nicht erreichbar,
 # gilt der zuletzt gelesene Stand; ohne solchen der Schnappschuss in
@@ -37,12 +41,8 @@ class EegPreise
   TIMEOUT_SECONDS = 3
   ZEITZONE = "Europe/Vienna".freeze
 
-  # Bisherige Sprungmarken auf /preise beibehalten (#preise-bad-voeslau usw.).
-  ANKER = {
-    "RC107602" => "bad-voeslau",
-    "RC108113" => "flugfeld",
-    "RC108354" => "voeslau-sooss"
-  }.freeze
+  # EEG Grünes-Licht-Bad-Vöslau
+  RC_NUMMER = "RC107602".freeze
 
   # Preise in ct/kWh. bezug = Bezugspreis brutto (für Haushalte maßgeblich),
   # bezug_netto = netto, einspeisung = Einspeisepreis.
@@ -66,10 +66,6 @@ class EegPreise
     :rc_number, :eeg_id, :name, :ust_prozent, :ust_hinweis, :einspeisung_hinweis,
     :zeitraeume, :gebuehren, :heute, keyword_init: true
   ) do
-    def anker
-      ANKER.fetch(rc_number) { rc_number.to_s.downcase.presence || eeg_id }
-    end
-
     # Zeiträume für die Anzeige, chronologisch: nur festgelegte Preise,
     # gleiche Preise zusammengefasst, der letzte Tarif ohne Ende.
     def anzeige
@@ -107,36 +103,23 @@ class EegPreise
     end
   end
 
-  Stand = Struct.new(:gemeinschaften, :erzeugt_am, :quelle, keyword_init: true) do
-    def mit_aktuellem_preis
-      gemeinschaften.select(&:aktuell)
+  Stand = Struct.new(:gemeinschaft, :erzeugt_am, :quelle, keyword_init: true) do
+    # Der heute gültige Zeitraum oder nil.
+    def aktuell
+      gemeinschaft&.aktuell
     end
 
-    # Gilt in allen Gemeinschaften derselbe aktuelle Preis? Dann dieser Zeitraum, sonst nil.
-    def einheitlich
-      aktuelle = gemeinschaften.map(&:aktuell)
-      return nil if aktuelle.empty? || aktuelle.any?(&:nil?)
-      return nil unless gemeinschaften.map(&:ust_prozent).uniq.size == 1
-
-      aktuelle.first if aktuelle.map { |z| [ z.bezug, z.einspeisung ] }.uniq.size == 1
+    def kuenftig
+      gemeinschaft ? gemeinschaft.kuenftig : []
     end
 
-    # Bezug und Einspeisung überall gleich hoch?
+    # Bezug und Einspeisung gleich hoch?
     def gleicher_preis_fuer_bezug_und_einspeisung?
-      aktuelle = mit_aktuellem_preis.map(&:aktuell)
-      aktuelle.any? && aktuelle.all? { |z| z.bezug == z.einspeisung }
+      aktuell.present? && aktuell.bezug == aktuell.einspeisung
     end
 
-    def bezugspreise
-      mit_aktuellem_preis.map { |g| g.aktuell.bezug }.uniq.sort
-    end
-
-    def einspeisepreise
-      mit_aktuellem_preis.map { |g| g.aktuell.einspeisung }.uniq.sort
-    end
-
-    def alle_ust_frei?
-      gemeinschaften.any? && gemeinschaften.all?(&:ust_frei?)
+    def ust_frei?
+      gemeinschaft.present? && gemeinschaft.ust_frei?
     end
 
     def live?
@@ -193,12 +176,15 @@ class EegPreise
     end
 
     # Prüft eine Antwort der Schnittstelle; gibt den Hash zurück oder nil.
+    # Der Hash enthält nur mehr die eigene Energiegemeinschaft.
     def parse(body)
       data = JSON.parse(body)
       return nil unless data.is_a?(Hash) && data["schema_version"] == SCHEMA_VERSION
 
+      data = data.merge("communities" => data.fetch("communities").select { |c| c["rc_number"] == RC_NUMMER })
+
       # Probeweise aufbauen: wirft bei fehlenden oder kaputten Feldern.
-      return nil if build(data, quelle: :api).gemeinschaften.empty?
+      return nil unless build(data, quelle: :api).gemeinschaft
 
       data
     rescue JSON::ParserError, TypeError, ArgumentError, NoMethodError, KeyError
@@ -214,12 +200,11 @@ class EegPreise
     end
 
     def build(data, quelle:, datum: heute)
-      gemeinschaften = Array(data.fetch("communities"))
-                         .reject { |c| c["demo"] }
-                         .map { |c| gemeinschaft(c, datum) }
-                         .select { |g| g.anzeige.any? }
+      eigene = Array(data.fetch("communities")).find { |c| c["rc_number"] == RC_NUMMER }
+      eeg = eigene && gemeinschaft(eigene, datum)
+      eeg = nil if eeg && eeg.anzeige.empty?
       erzeugt_am = data["generated_at"].presence && Time.zone.parse(data["generated_at"])&.in_time_zone(ZEITZONE)
-      Stand.new(gemeinschaften: gemeinschaften, erzeugt_am: erzeugt_am, quelle: quelle)
+      Stand.new(gemeinschaft: eeg, erzeugt_am: erzeugt_am, quelle: quelle)
     end
 
     # Holt die Schnittstelle und gibt den geprüften Hash zurück (oder nil).

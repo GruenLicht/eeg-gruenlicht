@@ -14,7 +14,7 @@ Rahmenbedingungen und bietet Interessierten eine Kontaktmöglichkeit.
 |---|---|
 | `/` | Startseite mit Servicebereich, häufigen Fragen, Social-Media-Kanälen, Anzahl der Einspeiser und Verbraucher sowie (falls eingerichtet) aktuellen Themen aus dem Forum |
 | `/preise` | Preise der Energiegemeinschaft, übernommen aus der Preis-Schnittstelle der EEG-Abrechnung (`EEG_PREISE_URL`) |
-| `/unterstuetzer` | Unterstützer und Transparenz: Zuwendungen an die Vereine und Transparenzregeln |
+| `/unterstuetzer` | Unterstützer und Transparenz: Zuwendungen an den Verein und Transparenzregeln |
 | `/blog`, `/blog/<titel>` | Blog; die Beiträge liegen als Markdown unter `app/content/blog/` |
 | `/impressum` | Impressum |
 | `/datenschutz` | Datenschutzinformation zu Website, Kontaktformular, Mitglieder-App und Home-Assistant-Integration |

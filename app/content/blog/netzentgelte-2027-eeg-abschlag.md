@@ -1,7 +1,7 @@
 ---
 title: "Netzentgelte 2027: Der EEG-Abschlag sinkt — was das für unsere Mitglieder heißt"
 date: 2026-11-06
-updated: 2026-11-12
+updated: 2026-12-26
 author: Christoph Fabianek
 category: Recht & Regeln
 summary: "Der Entwurf der Netztarife 2027 ist da. Für Strom aus der Energiegemeinschaft sinkt der Netzentgelt-Abschlag in unserem Regionalbereich von 28 auf 22 %. Wir rechnen vor, was das in Cent bedeutet, warum der Unterschied mittags im Sommer besonders klein wird — und was gleich bleibt."
@@ -23,7 +23,7 @@ Für Strom, den Sie aus der Energiegemeinschaft beziehen, zahlen Sie beim Netznu
 |---|---|---|
 | Standortbereich (dasselbe Haus bzw. derselbe Standort) | – | 100 % |
 | Lokalbereich (dieselbe Trafostation) | 57 % | 49 % |
-| Regionalbereich, Netzebenen 6 und 7 — **hier sind unsere EEGs** | 28 % | **22 %** |
+| Regionalbereich, Netzebenen 6 und 7 — **hier liegt unsere EEG** | 28 % | **22 %** |
 | Regionalbereich, Netzebenen 4 und 5 | 64 % | 58 % |
 
 Die E-Control begründet die Senkung mit dem Ausbau der Netze, vor allem im Mittel- und Niederspannungsbereich. Die Abschläge gelten wie bisher österreichweit einheitlich.
@@ -32,7 +32,7 @@ Der Abschlag wirkt nur auf den Arbeitspreis — nicht auf die Pauschale, den Lei
 
 ## Was heißt das in Cent?
 
-Unsere drei EEGs in Bad Vöslau liegen im Netzbereich Wien (Wiener Netze). So entwickelt sich dort der Netz-Arbeitspreis:
+Unsere EEG in Bad Vöslau liegt im Netzbereich Wien (Wiener Netze). So entwickelt sich dort der Netz-Arbeitspreis:
 
 | Netzbereich Wien | Arbeitspreis | für EEG-Strom | Vorteil je kWh |
 |---|---|---|---|
@@ -63,9 +63,9 @@ Mittags im Sommer bringt EEG-Strom beim Netzentgelt also künftig kaum noch eine
 ## Was sich sonst ändert
 
 - **Das Messentgelt fällt weg.** Bisher wurden dafür bis zu 2,40 € im Monat verrechnet. Zum Ausgleich steigt die Pauschale bis zur Umstellung von 54 € auf **82,80 € pro Jahr**.
-- **Der Leistungspreis kommt.** Ab der Umstellung zählt auch Ihre Lastspitze. EEG-Strom senkt sie bei regionalen Gemeinschaften wie unseren nicht. Alles dazu im [Beitrag zur Lastspitze](/blog/lastspitze-2027-portal-und-app).
+- **Der Leistungspreis kommt.** Ab der Umstellung zählt auch Ihre Lastspitze. EEG-Strom senkt sie bei regionalen Gemeinschaften wie unserer nicht. Alles dazu im [Beitrag zur Lastspitze](/blog/lastspitze-2027-portal-und-app).
 - **Die Netzkosten insgesamt sinken in Wien leicht.** Für einen Haushalt mit 3.500 kWh rechnet die E-Control im Netzbereich Wien mit rund 4,8 % weniger als 2026, nach der Umstellung mit rund 5 % weniger. Im Burgenland bleiben sie etwa gleich (−0,2 %) bzw. steigen nach der Umstellung um 1,6 %.
-- **Neu ist der Standortbereich:** Wer Strom im selben Haus teilt, etwa in einem Mehrparteienhaus mit gemeinsamer PV-Anlage, zahlt dafür künftig keinen Netz-Arbeitspreis. Für unsere regionalen EEGs ändert das nichts.
+- **Neu ist der Standortbereich:** Wer Strom im selben Haus teilt, etwa in einem Mehrparteienhaus mit gemeinsamer PV-Anlage, zahlt dafür künftig keinen Netz-Arbeitspreis. Für unsere regionale EEG ändert das nichts.
 
 ## Was gleich bleibt
 

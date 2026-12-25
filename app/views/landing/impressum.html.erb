@@ -1,145 +1,57 @@
 <% content_for :title, "Impressum" %>
-<% content_for :meta_description, "Impressum der EEG GrünLicht Vereine mit Vereinsangaben, Zustellanschrift, ZVR-Zahl und vertretungsberechtigten Personen." %>
+<% content_for :meta_description, "Impressum der EEG Grünes-Licht-Bad-Vöslau mit Vereinsangaben, Zustellanschrift, ZVR-Zahl und vertretungsberechtigten Personen." %>
 <% content_for :canonical_path, impressum_path %>
 
 <%
-    vereine = [
-        {
-            tab_id: "bad-voeslau",
-            tab_label: "EEG Grünes Licht Bad Vöslau",
-            name: "Erneuerbare-Energie-Gemeinschaft<br>Grünes-Licht-Bad-Vöslau",
-            short_name: "EEG GrünLicht Bad Vöslau",
-            address: [
-                "Michael Scherz-Straße 14",
-                "2540 Bad Vöslau",
-                "Österreich"
-            ],
-            zvr: "1369683586",
-            email: "office@eeg-gruenlicht.at",
-            statuten_pdf: "/statuten/Statuten_EEG-GLV_260618.pdf",
-            board: [
-                {
-                    role: "Obmann",
-                    name: "Dr. Christoph Fabianek",
-                    description: [
-                        "Christoph Fabianek ist Datenwissenschaftler und Technologieexperte mit langjähriger Erfahrung in IT, Datenmanagement und digitalen Infrastrukturen.",
-                        "Sein Schwerpunkt liegt auf sicherem und verantwortungsvollem Datenaustausch, insbesondere im Kontext der Energiewende und technischer Lösungen für Energiegemeinschaften.",
-                        "Als Mitbegründer von MyData- und OwnYourData-Initiativen setzt er sich für fairen, transparenten und datenschutzfreundlichen Umgang mit persönlichen und energierelevanten Daten ein."
-                    ]
-                },
-                {
-                    role: "Obmann-Stellvertretung",
-                    name: "Thomas Michael Glockner",
-                    description: [
-                        "Michael Glockner ist Betriebswirtschaftler mit langjähriger Erfahrung im höheren Management eines multinationalen Konzerns.",
-                        "Seit Jahren beschäftigt er sich mit eigenen Lösungen für Energieautonomie sowie mit Natur- und Umweltbewusstsein."
-                    ],
-                    focus: [
-                        "Umgang mit Zahlen",
-                        "Management und Teamarbeit",
-                        "Umsetzung von Zukunftslösungen"
-                    ]
-                },
-                {
-                    role: "Kassiererin",
-                    name: "Marta Glockner",
-                    description: [
-                        "Marta Glockner verfügt über eine Einzelhandelsausbildung im Buchhandel und war später langjährig in internationalen Konzernen tätig.",
-                        "Ihre Stärken liegen in Vernetzung, Teamwork sowie im Aufbau und in der Erhaltung von Konzepten und Strukturen."
-                    ],
-                    focus: [
-                        "Bewusstsein für Energieverbrauch und Energieproduktion schaffen",
-                        "Herausforderungen als Chance sehen",
-                        "Gemeinsamkeit stärken"
-                    ]
-                }
-            ]
-        },
-        {
-            tab_id: "flugfeld",
-            tab_label: "EEG Grünes Licht Bad Vöslau-Flugfeld",
-            name: "Erneuerbare-Energie-Gemeinschaft<br>Grünes-Licht-Bad-Vöslau-Flugfeld",
-            short_name: "EEG GrünLicht Flugfeld",
-            address: [
-                "Michael Scherz-Straße 14",
-                "2540 Bad Vöslau",
-                "Österreich"
-            ],
-            zvr: "1608928219",
-            email: "office@eeg-gruenlicht.at",
-            statuten_pdf: "/statuten/Statuten_EEG-GLF_260513.pdf",
-            board: [
-                {
-                    role: "Obmann",
-                    name: "Dr. Christoph Fabianek",
-                    description: [
-                        "Christoph Fabianek ist Datenwissenschaftler und Technologieexperte mit langjähriger Erfahrung in IT, Datenmanagement und digitalen Infrastrukturen.",
-                        "Sein Schwerpunkt liegt auf sicherem und verantwortungsvollem Datenaustausch, insbesondere im Kontext der Energiewende und technischer Lösungen für Energiegemeinschaften.",
-                        "Als Mitbegründer von MyData- und OwnYourData-Initiativen setzt er sich für fairen, transparenten und datenschutzfreundlichen Umgang mit persönlichen und energierelevanten Daten ein."
-                    ]
-                },
-                {
-                    role: "Obmann-Stellvertretung",
-                    name: "Thomas Sztavinovszki",
-                    description: [
-                        "Thomas Sztavinovszki ist gelernter Elektrotechniker mit über 20-jähriger Erfahrung im internationalen technischen Vertrieb.",
-                        "Seit langem interessiert er sich intensiv für Energieautarkie und erneuerbare Energien.",
-                        "In seiner Funktion verbindet er seine berufliche Zahlenaffinität und sein technisches Verständnis mit einer ausgeprägten sozialen Ader und dem Engagement für das Gemeinwohl."
-                    ],
-                    focus: [
-                        "Technische und wirtschaftliche Lösungsfindung",
-                        "Förderung des Gemeinwohls",
-                        "Umsetzung von erneuerbaren Energielösungen"
-                    ]
-                },
-                {
-                    role: "Kassier",
-                    name: "Bernhard Hein",
-                    description: [
-                        "Beeinflusst durch Fukushima schon früh mit dem Thema Energiewende beschäftigt. Gründet schon 2011 die facebook Gruppe - Europäische Energiewende - heute 28.000 aktive Mitglieder. Mein Interesse gilt vor allem neuen  Technologien und deren Umsetzung zur raschen Verwirklichung der Energiewende. EEGs sollen die Netze entlasten und Bewusstsein für die Verantwortlichkeit des Einzelnen schaffen wie auch zur Ermächtigung beitragen. So können wir lobbyistisch motivierte Bremsen umschiffen und Bewusstsein schaffen."
-                    ]
-                }
-            ]
-        },
-        {
-            tab_id: "bad-voeslau-sooss",
-            tab_label: "EEG Grünes Licht Bad Vöslau/Sooß",
-            name: "Erneuerbare-Energie-Gemeinschaft<br>Grünes-Licht-Bad-Vöslau-Sooss",
-            short_name: "EEG GrünLicht Bad Vöslau/Sooß",
-            address: [
-                "Michael Scherz-Straße 14",
-                "2540 Bad Vöslau",
-                "Österreich"
-            ],
-            zvr: "1773880994",
-            email: "office@eeg-gruenlicht.at",
-            statuten_pdf: "/statuten/Statuten_EEG-GLS_260624.pdf",
-            board: [
-                {
-                    role: "Obmann",
-                    name: "Dr. Christoph Fabianek",
-                    description: [
-                        "Christoph Fabianek ist Datenwissenschaftler und Technologieexperte mit langjähriger Erfahrung in IT, Datenmanagement und digitalen Infrastrukturen.",
-                        "Sein Schwerpunkt liegt auf sicherem und verantwortungsvollem Datenaustausch, insbesondere im Kontext der Energiewende und technischer Lösungen für Energiegemeinschaften.",
-                        "Als Mitbegründer von MyData- und OwnYourData-Initiativen setzt er sich für fairen, transparenten und datenschutzfreundlichen Umgang mit persönlichen und energierelevanten Daten ein."]
-                },
-                {
-                    role: "Obmann-Stellvertreterin",
-                    name: "Gabriela Heiss",
-                    description: [],
-                    focus: []
-                },
-                {
-                    role: "Kassier",
-                    name: "Josef Pfleger",
-                    description: [
-                        "Josef Pfleger ist ausgebildeter Techniker (HTL und Informatikstudium) und verfügt über 42 Jahre Berufserfahrung im IT-Bereich – sowohl im nationalen als auch im internationalen Umfeld.",
-                        "Seit zwölf Jahren im Ruhestand, beschäftigt er sich intensiv mit erneuerbaren Energie- und Heizungslösungen sowie mit der Optimierung des Energieverbrauchs. Darüber hinaus engagiert er sich ehrenamtlich in verschiedenen Organisationen."],
-                    focus: []
-                }
-            ]
-        }
-    ]
+    verein = {
+        name: "Erneuerbare-Energie-Gemeinschaft<br>Grünes-Licht-Bad-Vöslau",
+        short_name: "EEG Grünes-Licht-Bad-Vöslau",
+        address: [
+            "Michael Scherz-Straße 14",
+            "2540 Bad Vöslau",
+            "Österreich"
+        ],
+        zvr: "1369683586",
+        email: "office@eeg-gruenlicht.at",
+        statuten_pdf: "/statuten/Statuten_EEG-GLV_260618.pdf",
+        board: [
+            {
+                role: "Obmann",
+                name: "Dr. Christoph Fabianek",
+                description: [
+                    "Christoph Fabianek ist Datenwissenschaftler und Technologieexperte mit langjähriger Erfahrung in IT, Datenmanagement und digitalen Infrastrukturen.",
+                    "Sein Schwerpunkt liegt auf sicherem und verantwortungsvollem Datenaustausch, insbesondere im Kontext der Energiewende und technischer Lösungen für Energiegemeinschaften.",
+                    "Als Mitbegründer von MyData- und OwnYourData-Initiativen setzt er sich für fairen, transparenten und datenschutzfreundlichen Umgang mit persönlichen und energierelevanten Daten ein."
+                ]
+            },
+            {
+                role: "Obmann-Stellvertretung",
+                name: "Thomas Michael Glockner",
+                description: [
+                    "Michael Glockner ist Betriebswirtschaftler mit langjähriger Erfahrung im höheren Management eines multinationalen Konzerns.",
+                    "Seit Jahren beschäftigt er sich mit eigenen Lösungen für Energieautonomie sowie mit Natur- und Umweltbewusstsein."
+                ],
+                focus: [
+                    "Umgang mit Zahlen",
+                    "Management und Teamarbeit",
+                    "Umsetzung von Zukunftslösungen"
+                ]
+            },
+            {
+                role: "Kassiererin",
+                name: "Marta Glockner",
+                description: [
+                    "Marta Glockner verfügt über eine Einzelhandelsausbildung im Buchhandel und war später langjährig in internationalen Konzernen tätig.",
+                    "Ihre Stärken liegen in Vernetzung, Teamwork sowie im Aufbau und in der Erhaltung von Konzepten und Strukturen."
+                ],
+                focus: [
+                    "Bewusstsein für Energieverbrauch und Energieproduktion schaffen",
+                    "Herausforderungen als Chance sehen",
+                    "Gemeinsamkeit stärken"
+                ]
+            }
+        ]
+    }
 %>
 
 <section class="bg-white">
@@ -149,187 +61,153 @@
         </h1>
 
         <p class="mt-4 max-w-3xl text-sm leading-7 text-slate-600">
-            Die EEG GrünLicht wird organisatorisch über drei eigenständige Vereine geführt.
-            Die folgenden Karteireiter zeigen die jeweiligen Vereinsangaben und den
-            vertretungsberechtigten Vereinsvorstand.
+            Die EEG Grünes-Licht-Bad-Vöslau ist als Verein organisiert. Hier finden Sie die Vereinsangaben
+            und den vertretungsberechtigten Vereinsvorstand.
         </p>
 
-        <div
-            class="mt-10"
-            data-controller="tabs"
-            data-tabs-active-class="border-slate-200 border-b-white bg-white text-slate-900 shadow-sm"
-            data-tabs-inactive-class="border-slate-200 bg-slate-50 text-slate-600 hover:bg-white hover:text-slate-900"
-        >
-            <div class="border-b border-slate-200" role="tablist" aria-label="Vereinsauswahl">
-                <div class="flex flex-wrap items-end gap-x-2 gap-y-2">
-                    <% vereine.each_with_index do |verein, index| %>
-                        <button
-                            type="button"
-                            id="tab-<%= verein[:tab_id] %>"
-                            class="<%= index.zero? ? "border-slate-200 border-b-white bg-white text-slate-900 shadow-sm" : "border-slate-200 bg-slate-50 text-slate-600 hover:bg-white hover:text-slate-900" %> -mb-px rounded-t-xl border px-5 py-3 text-left text-sm font-semibold transition"
-                            role="tab"
-                            aria-selected="<%= index.zero? ? "true" : "false" %>"
-                            aria-controls="panel-<%= verein[:tab_id] %>"
-                            tabindex="<%= index.zero? ? "0" : "-1" %>"
-                            data-tabs-target="tab"
-                            data-action="click->tabs#select keydown->tabs#handleKeydown"
-                        >
-                            <%= verein[:tab_label] %>
-                        </button>
-                    <% end %>
+        <section class="mt-10">
+            <div class="flex flex-col gap-3 border-b border-slate-200 pb-6 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                    <p class="text-sm font-medium text-green-700">Verein</p>
+                    <h2 class="mt-1 text-xl font-semibold text-slate-900">
+                        <%= verein[:short_name] %>
+                    </h2>
                 </div>
+
+                <p class="text-sm font-medium text-slate-500">
+                    ZVR: <span class="text-slate-700"><%= verein[:zvr] %></span>
+                </p>
             </div>
 
-            <div class="mt-10 space-y-10">
-                <% vereine.each_with_index do |verein, index| %>
-                    <section
-                        id="panel-<%= verein[:tab_id] %>"
-                        class="<%= index.zero? ? "" : "hidden" %>"
-                        role="tabpanel"
-                        aria-labelledby="tab-<%= verein[:tab_id] %>"
-                        data-tabs-target="panel"
-                    >
-                        <div class="flex flex-col gap-3 border-b border-slate-200 pb-6 sm:flex-row sm:items-start sm:justify-between">
-                            <div>
-                                <p class="text-sm font-medium text-green-700">Verein</p>
-                                <h2 class="mt-1 text-xl font-semibold text-slate-900">
-                                    <%= verein[:short_name] %>
-                                </h2>
-                            </div>
+            <div class="mt-8 grid gap-10 lg:grid-cols-2">
+                <section>
+                    <h3 class="text-base font-semibold text-slate-900">Vereinsangaben</h3>
 
-                            <p class="text-sm font-medium text-slate-500">
-                                ZVR: <span class="text-slate-700"><%= verein[:zvr] %></span>
+                    <div class="mt-5 space-y-4">
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">Vereinsname</p>
+                            <p class="mt-1 text-slate-700"><%= verein[:name].html_safe %></p>
+                        </div>
+
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">Zustellanschrift</p>
+                            <p class="mt-1 text-slate-700">
+                                <% verein[:address].each do |line| %>
+                                    <%= line %><br>
+                                <% end %>
                             </p>
                         </div>
 
-                        <div class="mt-8 grid gap-10 lg:grid-cols-2">
-                            <section>
-                                <h3 class="text-base font-semibold text-slate-900">Vereinsangaben</h3>
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">ZVR-Zahl</p>
+                            <p class="mt-1 text-slate-700"><%= verein[:zvr] %></p>
+                            <p class="mt-1 text-sm text-slate-500">
+                                Eintragung im
+                                <a
+                                    href="https://citizen.bmi.gv.at/at.gv.bmi.fnsweb-p/zvn/public/Registerauszug"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="font-medium text-green-700 hover:text-green-800"
+                                >Zentralen Vereinsregister</a>
+                                überprüfbar (mit obiger ZVR-Zahl).
+                            </p>
+                        </div>
 
-                                <div class="mt-5 space-y-4">
-                                    <div>
-                                        <p class="text-sm font-medium text-slate-500">Vereinsname</p>
-                                        <p class="mt-1 text-slate-700"><%= verein[:name].html_safe %></p>
-                                    </div>
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">E-Mail</p>
+                            <p class="mt-1">
+                                <%= mail_to verein[:email], verein[:email], class: "text-green-700 hover:text-green-800" %>
+                            </p>
+                        </div>
 
-                                    <div>
-                                        <p class="text-sm font-medium text-slate-500">Zustellanschrift</p>
-                                        <p class="mt-1 text-slate-700">
-                                            <% verein[:address].each do |line| %>
-                                                <%= line %><br>
-                                            <% end %>
-                                        </p>
-                                    </div>
-
-                                    <div>
-                                        <p class="text-sm font-medium text-slate-500">ZVR-Zahl</p>
-                                        <p class="mt-1 text-slate-700"><%= verein[:zvr] %></p>
-                                        <p class="mt-1 text-sm text-slate-500">
-                                            Eintragung im
-                                            <a
-                                                href="https://citizen.bmi.gv.at/at.gv.bmi.fnsweb-p/zvn/public/Registerauszug"
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                class="font-medium text-green-700 hover:text-green-800"
-                                            >Zentralen Vereinsregister</a>
-                                            überprüfbar (mit obiger ZVR-Zahl).
-                                        </p>
-                                    </div>
-
-                                    <div>
-                                        <p class="text-sm font-medium text-slate-500">E-Mail</p>
-                                        <p class="mt-1">
-                                            <%= mail_to verein[:email], verein[:email], class: "text-green-700 hover:text-green-800" %>
-                                        </p>
-                                    </div>
-
-                                    <% if verein[:statuten_pdf].present? %>
-                                        <div>
-                                            <p class="text-sm font-medium text-slate-500">Statuten</p>
-                                            <p class="mt-1">
-                                                <a
-                                                    href="<%= verein[:statuten_pdf] %>"
-                                                    target="_blank"
-                                                    rel="noopener noreferrer"
-                                                    class="inline-flex items-center gap-1.5 font-medium text-green-700 hover:text-green-800"
-                                                >
-                                                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
-                                                    </svg>
-                                                    Vereinsstatuten herunterladen (PDF)
-                                                </a>
-                                            </p>
-                                        </div>
-                                    <% end %>
-                                </div>
-                            </section>
-
-                            <section>
-                                <h3 class="text-base font-semibold text-slate-900">Vereinsvorstand</h3>
-
-                                <p class="mt-2 text-sm leading-6 text-slate-500">
-                                    Der Vorstand vertritt den Verein nach außen und ist für die organisatorische
-                                    Abwicklung der Energiegemeinschaft zuständig.
+                        <% if verein[:statuten_pdf].present? %>
+                            <div>
+                                <p class="text-sm font-medium text-slate-500">Statuten</p>
+                                <p class="mt-1">
+                                    <a
+                                        href="<%= verein[:statuten_pdf] %>"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="inline-flex items-center gap-1.5 font-medium text-green-700 hover:text-green-800"
+                                    >
+                                        <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+                                        </svg>
+                                        Vereinsstatuten herunterladen (PDF)
+                                    </a>
                                 </p>
+                            </div>
+                        <% end %>
+                    </div>
+                </section>
 
-                                <div class="mt-5 space-y-3">
-                                    <% verein[:board].each do |person| %>
-                                        <% if person[:description].present? || person[:focus].present? %>
-                                            <details class="group">
-                                                <summary class="inline-disclosure-summary inline cursor-pointer">
-                                                    <span class="font-medium text-slate-900"><%= person[:role] %>:</span>
-                                                    <span class="ml-1 font-medium text-green-700 hover:text-green-800">
-                                                        <%= person[:name] %>
-                                                    </span>
-                                                </summary>
+                <section>
+                    <h3 class="text-base font-semibold text-slate-900">Vereinsvorstand</h3>
 
-                                                <div class="mt-5 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-sm leading-7 text-slate-600 shadow-sm">
-                                                    <% Array(person[:description]).each_with_index do |paragraph, paragraph_index| %>
-                                                        <p class="<%= paragraph_index.zero? ? "" : "mt-4" %>">
-                                                            <%= paragraph %>
-                                                        </p>
-                                                    <% end %>
+                    <p class="mt-2 text-sm leading-6 text-slate-500">
+                        Der Vorstand vertritt den Verein nach außen und ist für die organisatorische
+                        Abwicklung der Energiegemeinschaft zuständig.
+                    </p>
 
-                                                    <% if person[:focus].present? %>
-                                                        <div class="mt-4">
-                                                            <p class="font-medium text-slate-900">
-                                                                Schwerpunkte:
-                                                            </p>
+                    <div class="mt-5 space-y-3">
+                        <% verein[:board].each do |person| %>
+                            <% if person[:description].present? || person[:focus].present? %>
+                                <details class="group">
+                                    <summary class="inline-disclosure-summary inline cursor-pointer">
+                                        <span class="font-medium text-slate-900"><%= person[:role] %>:</span>
+                                        <span class="ml-1 font-medium text-green-700 hover:text-green-800">
+                                            <%= person[:name] %>
+                                        </span>
+                                    </summary>
 
-                                                            <ul class="mt-2 list-disc space-y-1 pl-5">
-                                                                <% person[:focus].each do |item| %>
-                                                                    <li><%= item %></li>
-                                                                <% end %>
-                                                            </ul>
-                                                        </div>
-                                                    <% end %>
-
-                                                    <div class="mt-5 border-t border-slate-100 pt-4">
-                                                        <button
-                                                            type="button"
-                                                            class="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-green-700"
-                                                            onclick="this.closest('details').removeAttribute('open')"
-                                                        >
-                                                            <span aria-hidden="true">×</span>
-                                                            Ausblenden
-                                                        </button>
-                                                    </div>
-                                                </div>
-                                            </details>
-                                        <% else %>
-                                            <p>
-                                                <span class="font-medium text-slate-900"><%= person[:role] %>:</span>
-                                                <%= person[:name] %>
+                                    <div class="mt-5 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-sm leading-7 text-slate-600 shadow-sm">
+                                        <% Array(person[:description]).each_with_index do |paragraph, paragraph_index| %>
+                                            <p class="<%= paragraph_index.zero? ? "" : "mt-4" %>">
+                                                <%= paragraph %>
                                             </p>
                                         <% end %>
-                                    <% end %>
-                                </div>
-                            </section>
-                        </div>
-                    </section>
-                <% end %>
+
+                                        <% if person[:focus].present? %>
+                                            <div class="mt-4">
+                                                <p class="font-medium text-slate-900">
+                                                    Schwerpunkte:
+                                                </p>
+
+                                                <ul class="mt-2 list-disc space-y-1 pl-5">
+                                                    <% person[:focus].each do |item| %>
+                                                        <li><%= item %></li>
+                                                    <% end %>
+                                                </ul>
+                                            </div>
+                                        <% end %>
+
+                                        <div class="mt-5 border-t border-slate-100 pt-4">
+                                            <button
+                                                type="button"
+                                                class="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-green-700"
+                                                onclick="this.closest('details').removeAttribute('open')"
+                                            >
+                                                <span aria-hidden="true">×</span>
+                                                Ausblenden
+                                            </button>
+                                        </div>
+                                    </div>
+                                </details>
+                            <% else %>
+                                <p>
+                                    <span class="font-medium text-slate-900"><%= person[:role] %>:</span>
+                                    <%= person[:name] %>
+                                </p>
+                            <% end %>
+                        <% end %>
+                    </div>
+                </section>
             </div>
-        </div>
+
+            <p class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-sm leading-7 text-slate-600">
+                Die Vereine Flugfeld und Sooß haben ihren Betrieb mit 30. November 2026 beendet, ihre Mitglieder sind seit Dezember 2026 Teil der EEG Grünes-Licht-Bad-Vöslau.
+            </p>
+        </section>
 
         <div class="mt-10 space-y-10 text-slate-700">
             <section>
@@ -338,17 +216,17 @@
                 <div class="mt-5 space-y-5 leading-7">
                     <p>
                         <span class="font-medium text-slate-900">Links:</span>
-                        Die Vereine überprüfen fremde Webseiten, auf die direkt von dieser Webseite aus verlinkt wird, nicht laufend auf Inhalt oder Gesetzmäßigkeit. Die Vereine haben keinen Einfluss auf die Gestaltung dieser Webseiten und distanzieren sich ausdrücklich von allen dort veröffentlichten Inhalten, die gegebenenfalls rechtswidrig sein könnten. Für solche Inhalte wird keine Verantwortung oder Haftung übernommen.
+                        Der Verein überprüft fremde Webseiten, auf die direkt von dieser Webseite aus verlinkt wird, nicht laufend auf Inhalt oder Gesetzmäßigkeit. Der Verein hat keinen Einfluss auf die Gestaltung dieser Webseiten und distanziert sich ausdrücklich von allen dort veröffentlichten Inhalten, die gegebenenfalls rechtswidrig sein könnten. Für solche Inhalte wird keine Verantwortung oder Haftung übernommen.
                     </p>
 
                     <p>
                         <span class="font-medium text-slate-900">Urheberrecht:</span>
-                        Die Inhalte dieser Webseite unterliegen urheberrechtlichem Schutz. Jede Verwendung, Vervielfältigung oder Verbreitung von bereitgestellten Inhalten bedarf der vorherigen Zustimmung des jeweiligen Webseitenbetreibers, sofern dies gesetzlich nicht ausdrücklich erlaubt ist.
+                        Die Inhalte dieser Webseite unterliegen urheberrechtlichem Schutz. Jede Verwendung, Vervielfältigung oder Verbreitung von bereitgestellten Inhalten bedarf der vorherigen Zustimmung des Webseitenbetreibers, sofern dies gesetzlich nicht ausdrücklich erlaubt ist.
                     </p>
 
                     <p>
                         <span class="font-medium text-slate-900">Änderungen:</span>
-                        Die Vereine behalten sich das Recht vor, Änderungen oder Ergänzungen der bereitgestellten Informationen ohne vorherige Ankündigung vorzunehmen.
+                        Der Verein behält sich das Recht vor, Änderungen oder Ergänzungen der bereitgestellten Informationen ohne vorherige Ankündigung vorzunehmen.
                     </p>
 
                     <p>
@@ -361,34 +239,3 @@
         </div>
     </div>
 </section>
-
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-        document.querySelectorAll("[data-controller='tabs']").forEach(function (tabsRoot) {
-            const tabs = Array.from(tabsRoot.querySelectorAll("[data-tabs-target='tab']"));
-            const panels = Array.from(tabsRoot.querySelectorAll("[data-tabs-target='panel']"));
-            const activeClass = tabsRoot.dataset.tabsActiveClass.split(" ");
-            const inactiveClass = tabsRoot.dataset.tabsInactiveClass.split(" ");
-
-            function selectTab(selectedTab) {
-                tabs.forEach(function (tab) {
-                    const active = tab === selectedTab;
-
-                    tab.setAttribute("aria-selected", active ? "true" : "false");
-                    tab.classList.remove(...(active ? inactiveClass : activeClass));
-                    tab.classList.add(...(active ? activeClass : inactiveClass));
-                });
-
-                panels.forEach(function (panel) {
-                    panel.classList.toggle("hidden", panel.id !== selectedTab.getAttribute("aria-controls"));
-                });
-            }
-
-            tabs.forEach(function (tab) {
-                tab.addEventListener("click", function () {
-                    selectTab(tab);
-                });
-            });
-        });
-    });
-</script>

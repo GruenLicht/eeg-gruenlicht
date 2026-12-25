@@ -26,14 +26,6 @@ module PreiseHelper
     "#{preis_zahl(wert)} ct/kWh"
   end
 
-  # Bereich mehrerer Preise: [10, 11] -> "10–11 ct/kWh"
-  def ct_kwh_bereich(werte)
-    werte = werte.uniq.sort
-    return ct_kwh(werte.first) if werte.size == 1
-
-    "#{preis_zahl(werte.first)}–#{preis_zahl(werte.last)} ct/kWh"
-  end
-
   def euro(wert)
     "#{number_with_precision(wert, precision: 2, separator: ",", delimiter: ".")} €"
   end
@@ -63,25 +55,17 @@ module PreiseHelper
     gemeinschaft.ust_frei? ? "USt-frei" : "inkl. #{preis_zahl(gemeinschaft.ust_prozent)} % USt"
   end
 
-  # Aktueller Bezugspreis über alle Gemeinschaften, z.B. "11 ct/kWh USt-frei"
-  # oder "10–11 ct/kWh (je nach Energiegemeinschaft)".
+  # Aktueller Bezugspreis, z.B. "11 ct/kWh USt-frei".
   def bezugspreis_kurz(stand = eeg_preise)
-    preise = stand.bezugspreise
-    return "laut Preisliste" if preise.empty?
+    return "laut Preisliste" unless stand.aktuell
 
-    text = ct_kwh_bereich(preise)
-    text += " USt-frei" if stand.alle_ust_frei?
-    text += " (je nach Energiegemeinschaft)" if preise.size > 1
+    text = ct_kwh(stand.aktuell.bezug)
+    text += " USt-frei" if stand.ust_frei?
     text
   end
 
   def einspeisepreis_kurz(stand = eeg_preise)
-    preise = stand.einspeisepreise
-    return "laut Preisliste" if preise.empty?
-
-    text = ct_kwh_bereich(preise)
-    text += " (je nach Energiegemeinschaft)" if preise.size > 1
-    text
+    stand.aktuell ? ct_kwh(stand.aktuell.einspeisung) : "laut Preisliste"
   end
 
   # Hinweis zum Einspeisepreis: Die EEG zahlt den Preis inklusive einer allfälligen
@@ -90,20 +74,18 @@ module PreiseHelper
 
   # Kurzform für Bezug und Einspeisung zusammen, z.B. "11 ct/kWh USt-frei".
   def energiepreis_kurz(stand = eeg_preise)
-    if stand.gleicher_preis_fuer_bezug_und_einspeisung? && stand.bezugspreise.size == 1
+    if stand.gleicher_preis_fuer_bezug_und_einspeisung?
       bezugspreis_kurz(stand)
     else
       "Bezug #{bezugspreis_kurz(stand)}, Einspeisung #{einspeisepreis_kurz(stand)}"
     end
   end
 
-  # Beschlossene künftige Preise je Gemeinschaft, z.B.
-  # ["ab 1. Jänner 2027 in der EEG Grünes Licht Bad Vöslau: Bezug 12 ct/kWh, Einspeisung 12 ct/kWh"]
+  # Beschlossene künftige Preise, z.B.
+  # ["ab 1. Jänner 2027: Bezug 12 ct/kWh, Einspeisung 12 ct/kWh"]
   def preisaenderungen(stand = eeg_preise)
-    stand.gemeinschaften.flat_map do |g|
-      g.kuenftig.map do |z|
-        "ab #{preis_datum(z.von)} in der #{g.name}: Bezug #{ct_kwh(z.bezug)}, Einspeisung #{ct_kwh(z.einspeisung)}"
-      end
+    stand.kuenftig.map do |z|
+      "ab #{preis_datum(z.von)}: Bezug #{ct_kwh(z.bezug)}, Einspeisung #{ct_kwh(z.einspeisung)}"
     end
   end
 

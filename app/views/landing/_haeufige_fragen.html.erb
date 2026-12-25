@@ -241,19 +241,14 @@
                                 <li>
                                     <strong>Energiepreis der EEG:</strong> derzeit <strong><%= bezugspreis_kurz %></strong>. Ihn verrechnet die EEG
                                     mit der monatlichen Abrechnung.
-                                    <% gemeinschaften = eeg_preise.mit_aktuellem_preis %>
-                                    <% if eeg_preise.bezugspreise.size == 1 && gemeinschaften.any? %>
-                                        <% g = gemeinschaften.first %>
+                                    <% if (preis = eeg_preise.aktuell) %>
                                         Beispiel: Beziehen Sie in einem Monat <%= PreiseHelper::BEISPIEL_KWH %>&nbsp;kWh aus der Gemeinschaft, sind das
-                                        <%= PreiseHelper::BEISPIEL_KWH %> × <%= preis_zahl(g.aktuell.bezug) %>&nbsp;ct = <strong><%= euro(PreiseHelper::BEISPIEL_KWH * g.aktuell.bezug / 100) %></strong>.
-                                    <% elsif gemeinschaften.any? %>
-                                        Beispiel für <%= PreiseHelper::BEISPIEL_KWH %>&nbsp;kWh in einem Monat:
-                                        <%= safe_join(gemeinschaften.map { |g| "#{g.name}: #{PreiseHelper::BEISPIEL_KWH} × #{preis_zahl(g.aktuell.bezug)} ct = #{euro(PreiseHelper::BEISPIEL_KWH * g.aktuell.bezug / 100)}" }, "; ") %>.
+                                        <%= PreiseHelper::BEISPIEL_KWH %> × <%= preis_zahl(preis.bezug) %>&nbsp;ct = <strong><%= euro(PreiseHelper::BEISPIEL_KWH * preis.bezug / 100) %></strong>.
                                     <% end %>
                                 </li>
                                 <li>
                                     <strong>Netzentgelt mit ermäßigtem Arbeitspreis:</strong> Für Strom aus der Gemeinschaft ist der
-                                    Arbeitspreis des Netznutzungsentgelts im Regionalbereich, in dem unsere EEGs liegen, niedriger:
+                                    Arbeitspreis des Netznutzungsentgelts im Regionalbereich, in dem unsere EEG liegt, niedriger:
                                     <%= netz_ermaessigung_text %>. Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag entfallen
                                     für diesen Strom. Das Netzentgelt verrechnet wie gewohnt Ihr Netzbetreiber
                                     bzw. Stromlieferant, nicht die EEG.

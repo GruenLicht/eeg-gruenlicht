@@ -1,7 +1,7 @@
 ---
 title: "Ab 2027 zählt die Lastspitze: Was das bedeutet — und wo Sie Ihre sehen"
 date: 2026-10-10
-updated: 2026-11-07
+updated: 2026-12-26
 author: Christoph Fabianek
 category: Abrechnung
 summary: "Ab 2027 hängt das Netzentgelt auch davon ab, wie viel Strom Sie gleichzeitig beziehen. Wir erklären, was sich ändert, was das für EEG-Mitglieder heißt — und zeigen unseren Mitgliedern ihre eigene Lastspitze schon heute im Portal und in der App."
@@ -28,7 +28,7 @@ Die Grundlage ist inzwischen beschlossen: Die [Systemnutzungsentgelte-Grundsatzv
 
 Die Preise legt die Regulierungskommission der E-Control in einer eigenen Tarifverordnung fest, je Netzbereich unterschiedlich. Dazu liegt seit Ende Oktober 2026 der Begutachtungsentwurf der Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027) vor; die Kundmachung wird gegen Ende 2026 erwartet. Nach dem Entwurf gilt nach der Umstellung auf Netzebene 7 (alle Beträge netto ohne Umsatzsteuer, Entwurf, kann sich noch ändern):
 
-- **Netzbereich Wien** (Wiener Netze, dazu gehören unsere drei EEGs in Bad Vöslau): Leistungspreis **29,52 € pro kW und Jahr** bis 10 kW (2,46 € im Monat) und **44,28 €** für den Teil darüber (3,69 € im Monat); Arbeitspreis **5,58 ct/kWh**, in den günstigeren Zeitfenstern (siehe unten) 80 % davon, also 4,46 ct/kWh. Dazu kommt ein Netzverlustentgelt von 0,588 ct/kWh, das getrennt verrechnet wird.
+- **Netzbereich Wien** (Wiener Netze, dazu gehört unsere EEG in Bad Vöslau): Leistungspreis **29,52 € pro kW und Jahr** bis 10 kW (2,46 € im Monat) und **44,28 €** für den Teil darüber (3,69 € im Monat); Arbeitspreis **5,58 ct/kWh**, in den günstigeren Zeitfenstern (siehe unten) 80 % davon, also 4,46 ct/kWh. Dazu kommt ein Netzverlustentgelt von 0,588 ct/kWh, das getrennt verrechnet wird.
 - **Netzbereich Burgenland** (Netz Burgenland): Leistungspreis **40,80 €** bzw. **61,20 € pro kW und Jahr**, Arbeitspreis **6,60 ct/kWh**, in den günstigeren Zeitfenstern ebenfalls 80 % davon.
 
 Die Summe der Netzkosten bleibt [laut E-Control](https://www.e-control.at/documents/1785851/1811582/03-Karin-Emberger-FachVA-GrundsatzVO-14072026.pdf/ea12f281-8d5e-3724-9869-b9014f0fab92?t=1784034800793) gleich, sie wird nur anders verteilt: Rund drei von vier Haushalten sollen künftig weniger zahlen, wer hohe Spitzen hat, zahlt mehr.
@@ -46,7 +46,7 @@ Eine Viertelstunde mit durchschnittlich 10 kW entspricht 2,5 kWh. Zur Orientieru
 
 Die Ermäßigung der Energiegemeinschaft wirkt beim **Arbeitspreis**: Für Strom, den Sie aus der EEG beziehen, sinkt er bei uns im Regionalbereich derzeit um 28 %, laut Tarifentwurf ab 2027 um 22 % (mehr dazu im [Beitrag zu den Netzentgelten 2027](/blog/netzentgelte-2027-eeg-abschlag)).
 
-Ihre **Lastspitze** senkt EEG-Strom dagegen nicht. Nach der Grundsatzverordnung wird geteilter Strom nur dann von der Spitze abgezogen, wenn er über gemeinsame Leitungen im selben Haus bzw. am selben Standort geteilt wird — nicht, wenn er wie bei regionalen Gemeinschaften (also auch unseren) über das öffentliche Netz fließt.
+Ihre **Lastspitze** senkt EEG-Strom dagegen nicht. Nach der Grundsatzverordnung wird geteilter Strom nur dann von der Spitze abgezogen, wenn er über gemeinsame Leitungen im selben Haus bzw. am selben Standort geteilt wird — nicht, wenn er wie bei regionalen Gemeinschaften (also auch unserer) über das öffentliche Netz fließt.
 
 Ehrlich gesagt heißt das: Je größer der Leistungsanteil an den Netzentgelten wird, desto kleiner wird *im Verhältnis* der Netzvorteil aus der EEG. Er bleibt aber bestehen, ebenso der faire Energiepreis innerhalb der Gemeinschaft.
 

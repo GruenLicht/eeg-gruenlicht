@@ -22,11 +22,11 @@ class PreiseTest < ActionDispatch::IntegrationTest
   # Schnappschuss mit geändertem Preis als Antwort der Schnittstelle.
   def stub_preis(bezug, einspeisung = bezug, upcoming: nil)
     data = EegPreise.snapshot
-    data["communities"].each do |c|
-      next if c["demo"]
-
-      c["current"].merge!("consumption_ct_per_kwh" => bezug, "consumption_ct_per_kwh_gross" => bezug, "feed_in_ct_per_kwh" => einspeisung)
-      c["upcoming"] = upcoming if upcoming
+    eeg = data["communities"].first
+    eeg["current"].merge!("consumption_ct_per_kwh" => bezug, "consumption_ct_per_kwh_gross" => bezug, "feed_in_ct_per_kwh" => einspeisung)
+    if upcoming
+      eeg["current"]["valid_to"] = (Date.iso8601(upcoming.first["valid_from"]) - 1).iso8601
+      eeg["upcoming"] = upcoming
     end
     EegPreise.fetcher = -> { data }
   end
@@ -35,18 +35,16 @@ class PreiseTest < ActionDispatch::IntegrationTest
     Nokogiri::HTML(html).text.squish
   end
 
-  test "/preise zeigt aktuelle, offene und bisherige Preise je EEG ohne Demo-EEG" do
+  test "/preise zeigt aktuelle und bisherige Preise nur der EEG Bad Vöslau" do
     get preise_path, headers: BROWSER_HEADERS
 
     assert_response :success
     body = text(response.body)
-    %w[bad-voeslau flugfeld voeslau-sooss].each do |anker|
-      assert_includes response.body, %(id="preise-#{anker}")
-    end
+    assert_includes response.body, %(id="preise-bad-voeslau")
+    assert_equal 1, Nokogiri::HTML(response.body).css("table").size
     assert_includes body, "Aktueller Preis, gültig seit 1. Juli 2026"
-    assert_includes body, "Aktueller Preis, gültig seit 1. Juni 2026"
     assert_includes body, "Einspeisepreis 11 ct/kWh inkl. allfälliger USt"
-    assert_includes body, "1. Mai bis 30. Juni 2026 12 ct/kWh USt-frei 12 ct/kWh inkl. allfälliger USt Historisch"
+    assert_includes body, "1. März bis 30. Juni 2026 12 ct/kWh USt-frei 12 ct/kWh inkl. allfälliger USt Historisch"
     assert_includes body, "steuerbefreit gem. § 6 Abs. 1 Z 27 UStG"
     refute_includes body, "festgelegt"
     refute_includes body, "2027"
@@ -111,7 +109,7 @@ class PreiseTest < ActionDispatch::IntegrationTest
     refute_includes body, "2028"
 
     get root_path, headers: BROWSER_HEADERS
-    assert_includes text(response.body), "Bereits beschlossen: ab 1. Jänner 2027 in der EEG Grünes Licht Bad Vöslau: Bezug 10,5 ct/kWh"
+    assert_includes text(response.body), "Bereits beschlossen: ab 1. Jänner 2027: Bezug 10,5 ct/kWh"
   end
 
   test "ohne Antwort der Schnittstelle bleibt der letzte Stand stehen" do
@@ -157,6 +155,23 @@ class PreiseTest < ActionDispatch::IntegrationTest
 
     get root_path, headers: BROWSER_HEADERS
     refute_includes text(response.body), "Bereits beschlossen"
+  end
+
+  test "weitere EEGs der Schnittstelle erscheinen nirgends" do
+    data = EegPreise.snapshot
+    fremd = data["communities"].first.deep_dup.merge("rc_number" => "RC108113", "display_name" => "EEG Grünes Licht Bad Vöslau-Flugfeld")
+    fremd["current"].merge!("consumption_ct_per_kwh" => 7, "consumption_ct_per_kwh_gross" => 7, "feed_in_ct_per_kwh" => 7)
+    data["communities"].unshift(fremd)
+    EegPreise.fetcher = -> { data }
+
+    [ root_path, preise_path ].each do |pfad|
+      get pfad, headers: BROWSER_HEADERS
+      assert_response :success
+      assert_includes response.body, "11 ct/kWh"
+      refute_match(/\b7 ct\/kWh/, response.body)
+      refute_includes response.body, "Flugfeld"
+      refute_includes response.body, "RC108113"
+    end
   end
 
   test "/preise steht in der Sitemap" do

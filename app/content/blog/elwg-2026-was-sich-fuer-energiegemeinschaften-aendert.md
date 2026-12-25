@@ -1,10 +1,10 @@
 ---
 title: "Das neue ElWG ist da: Was sich für unsere Energiegemeinschaft ändert"
 date: 2026-10-01
-updated: 2026-11-12
+updated: 2026-12-26
 author: Christoph Fabianek
 category: Recht & Regeln
-summary: "Seit 1. Oktober 2026 gilt das neue Elektrizitätswirtschaftsgesetz. Für Mitglieder unserer EEGs ändert sich im Alltag wenig — rundherum aber einiges. Ein Überblick, was neu ist, was bleibt und was noch offen ist."
+summary: "Seit 1. Oktober 2026 gilt das neue Elektrizitätswirtschaftsgesetz. Für Mitglieder unserer EEG ändert sich im Alltag wenig — rundherum aber einiges. Ein Überblick, was neu ist, was bleibt und was noch offen ist."
 draft: false
 ---
 
@@ -15,17 +15,17 @@ Die gute Nachricht vorweg: **Für Sie als Mitglied ändert sich im Alltag prakti
 ## Was bleibt gleich?
 
 - **Bestehende Energiegemeinschaften bleiben bestehen.** Sie müssen weder neu gegründet noch aufgelöst werden — sie werden in das neue Recht übergeführt. Was das für neue Mitglieder bedeutet, lesen Sie im nächsten Abschnitt.
-- **Reduzierte Netzentgelte** gelten weiterhin für den Strom, den Sie tatsächlich aus der EEG beziehen. Unsere Gemeinschaften liegen im *Regionalbereich*; dort sinkt der Arbeitspreis des Netznutzungsentgelts derzeit um **28 %** (laut Tarifentwurf ab 2027 um 22 %, siehe [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag)).
+- **Reduzierte Netzentgelte** gelten weiterhin für den Strom, den Sie tatsächlich aus der EEG beziehen. Unsere Gemeinschaft liegt im *Regionalbereich*; dort sinkt der Arbeitspreis des Netznutzungsentgelts derzeit um **28 %** (laut Tarifentwurf ab 2027 um 22 %, siehe [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag)).
 - **Steuerliche Vorteile:** Für EEG-Strom entfallen weiterhin Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag. Diese Begünstigung bleibt den Erneuerbare-Energie-Gemeinschaften vorbehalten.
 - **Ihre Daten:** Die Freigabe Ihrer Viertelstundenwerte erteilen weiterhin Sie selbst beim Netzbetreiber — niemand kann das stellvertretend für Sie erledigen.
 
 ## Was ist neu?
 
-### Eine EEG für das ganze Umspannwerk Baden (Update November 2026)
+### Eine EEG für das ganze Umspannwerk Baden (Update Dezember 2026)
 
-Zum Regionalbereich zählen laut ElWG alle Mittelspannungs-Sammelschienen eines Umspannwerks, die ohne Umspannung miteinander verschaltet werden können. Seit der Umstellung beim Netzbetreiber können damit alle Zählpunkte am **Umspannwerk Baden** in einer gemeinsamen Energiegemeinschaft teilnehmen — die bisherige Aufteilung auf die EEGs Bad Vöslau, Bad Vöslau-Flugfeld und Bad Vöslau/Sooß ist nicht mehr notwendig.
+Zum Regionalbereich zählen laut ElWG alle Mittelspannungs-Sammelschienen eines Umspannwerks, die ohne Umspannung miteinander verschaltet werden können. Seit der Umstellung beim Netzbetreiber können damit alle Zählpunkte am **Umspannwerk Baden** in einer gemeinsamen Energiegemeinschaft teilnehmen. Diesen Schritt haben wir gemacht: Seit 1. Dezember 2026 sind auch die Mitglieder der früheren EEGs Flugfeld und Sooß Teil der **EEG Grünes-Licht-Bad-Vöslau**.
 
-Neue Mitglieder nehmen wir deshalb nur mehr in der **EEG Bad Vöslau** auf. Voraussetzung ist, dass Ihr Zählpunkt am Umspannwerk Baden angeschlossen ist — erkennbar an der Beauskunftungskennzahl, die mit 00BA21, 00BA22 oder 00BA23 beginnt. Zum [Beitrittsantrag](/#beitritt).
+Auch neue Mitglieder nehmen wir in dieser EEG auf. Voraussetzung ist, dass Ihr Zählpunkt am Umspannwerk Baden angeschlossen ist — erkennbar an der Beauskunftungskennzahl, die mit 00BA21, 00BA22 oder 00BA23 beginnt. Zum [Beitrittsantrag](/#beitritt).
 
 ### Neue Namen für die Nahebereiche
 
@@ -35,7 +35,7 @@ Wie „nah" Erzeugung und Verbrauch beieinander liegen, regelt künftig der **Na
 |---|---|---|
 | Standortbereich | dasselbe Haus bzw. derselbe Hausanschluss | ja (ab 2027 praktisch nutzbar) |
 | Lokalbereich | dieselbe Trafostation, typ. 1–2 km | ja |
-| Regionalbereich | dasselbe Umspannwerk, typ. bis ca. 30 km | ja — **hier sind unsere EEGs** |
+| Regionalbereich | dasselbe Umspannwerk, typ. bis ca. 30 km | ja — **hier liegt unsere EEG** |
 | Gebotszone | mehrere Umspannwerke bzw. ganz Österreich | nein |
 
 ### Gemeinsam Strom nutzen — auch ohne Verein
@@ -52,7 +52,7 @@ Für unsere Mitglieder ist das vor allem eine Ergänzung: Die EEG bleibt die ein
 
 Wer Strom im größeren Stil weitergibt, hat künftig ähnliche Pflichten wie ein Stromlieferant: allgemeine Lieferbedingungen, ein Informationsblatt, Preisänderungen mindestens einen Monat im Voraus und transparente Rechnungen. Diese Pflichten greifen erst ab bestimmten Schwellenwerten — laut Koordinationsstelle bei EEGs ab mehr als **100 kW** Erzeugungs- und Speicherleistung. Außerdem haben Teilnehmende ein **Wahlrecht zwischen Monats- und Jahresrechnung** — wir rechnen ohnehin monatlich ab.
 
-Ob und ab wann diese Pflichten für unsere Gemeinschaften greifen, prüfen wir gerade gemeinsam mit unseren Statuten und Verträgen. Ändert sich dadurch etwas für Sie, informieren wir Sie rechtzeitig vorab.
+Ob und ab wann diese Pflichten für unsere Gemeinschaft greifen, prüfen wir gerade gemeinsam mit unseren Statuten und Verträgen. Ändert sich dadurch etwas für Sie, informieren wir Sie rechtzeitig vorab.
 
 ## Was ist noch offen?
 
