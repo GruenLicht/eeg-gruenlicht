@@ -42,11 +42,12 @@
         ]
     }
 
-    # Vereine, die ihren Betrieb mit 30. November 2026 beendet haben. Die Zuwendungen
-    # bleiben unverändert sichtbar.
-    fruehere_vereine = [
+    # EEGs, die ihren Betrieb mit 30. November 2026 beendet haben. Die Zuwendungen
+    # bleiben unverändert sichtbar, :verbleib sagt, was danach geschah.
+    weitere_vereine = [
         {
             short_name: "EEG Grünes-Licht-Bad-Vöslau-Flugfeld",
+            verbleib: "Die Anschubunterstützungen der Gründungsmitglieder wurden zurückgezahlt. Die Zuwendung der Grünen Bad Vöslau geht an die EEG Grünes-Licht-Bad-Vöslau.",
             gegruendet: "2026",
             anschub: [
                 {
@@ -71,6 +72,7 @@
         },
         {
             short_name: "EEG Grünes-Licht-Bad-Vöslau-Sooss",
+            verbleib: "Der Verein besteht weiter und wird in eine lokale Energiegemeinschaft umgewandelt.",
             gegruendet: "2026",
             anschub: [
                 {
@@ -278,32 +280,34 @@
                 </div>
             </section>
 
-            <section id="fruehere-vereine" class="scroll-mt-28">
-                <h2 class="text-xl font-semibold text-slate-900">Frühere Vereine</h2>
+            <section id="flugfeld-und-sooss" class="scroll-mt-28">
+                <h2 class="text-xl font-semibold text-slate-900">Flugfeld und Sooß</h2>
 
                 <p class="mt-4 leading-7 text-slate-600">
-                    Die Vereine Flugfeld und Sooß haben ihren Betrieb mit 30. November 2026 beendet, ihre
+                    Die EEGs Flugfeld und Sooß haben ihren Betrieb mit 30. November 2026 beendet, ihre
                     Mitglieder sind seit Dezember 2026 Teil der EEG Grünes-Licht-Bad-Vöslau. Die Zuwendungen
                     an die beiden Vereine bleiben hier sichtbar.
                 </p>
 
-                <% fruehere_vereine.each do |frueher| %>
+                <% weitere_vereine.each do |weiterer| %>
                     <div class="mt-8">
                         <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
-                            <h3 class="text-base font-semibold text-slate-900"><%= frueher[:short_name] %></h3>
+                            <h3 class="text-base font-semibold text-slate-900"><%= weiterer[:short_name] %></h3>
                             <p class="text-sm font-medium text-slate-500">
-                                gegründet <span class="text-slate-700"><%= frueher[:gegruendet] %></span>
+                                gegründet <span class="text-slate-700"><%= weiterer[:gegruendet] %></span>
                             </p>
                         </div>
 
-                        <%= render "zuwendungen", zuwendungen: frueher[:anschub] %>
+                        <%= render "zuwendungen", zuwendungen: weiterer[:anschub] %>
+
+                        <p class="mt-4 text-sm leading-6 text-slate-600"><%= weiterer[:verbleib] %></p>
                     </div>
                 <% end %>
 
-                <p class="mt-4 text-sm leading-6 text-slate-500">
+                <p class="mt-8 text-sm leading-6 text-slate-500">
                     Aus diesen Zuwendungen entstanden keine Mitgliedschafts-, Einfluss- oder Sonderrechte.
-                    Den digitalen Vereinssitz stellte Christoph Fabianek, zugleich Obmann, auch diesen beiden
-                    Vereinen kostenfrei zur Verfügung.
+                    Christoph Fabianek, zugleich Obmann, hat auch diesen beiden Vereinen den digitalen
+                    Vereinssitz kostenfrei zur Verfügung gestellt.
                 </p>
             </section>
         </div>

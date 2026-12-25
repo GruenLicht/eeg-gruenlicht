@@ -1,7 +1,7 @@
 require "test_helper"
 
 # Die Website spricht nur mehr von einem Verein. Flugfeld und Sooß kommen nur noch
-# im Hinweis des Impressums und unter „Frühere Vereine“ vor.
+# im Hinweis des Impressums und in einem eigenen Abschnitt der Unterstützer vor.
 class VereinTest < ActionDispatch::IntegrationTest
   BROWSER_HEADERS = {
     "User-Agent" => "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -36,16 +36,18 @@ class VereinTest < ActionDispatch::IntegrationTest
     assert File.exist?(Rails.root.join("public", pdf.first.delete_prefix("/")))
   end
 
-  test "Unterstützer zeigt alle Zuwendungen, die früheren Vereine gesammelt" do
+  test "Unterstützer zeigt alle Zuwendungen, Flugfeld und Sooß gesammelt" do
     doc = seite(unterstuetzer_path)
-    frueher = doc.at_css("#fruehere-vereine").text.squish
+    abschnitt = doc.at_css("#flugfeld-und-sooss").text.squish
 
     assert_empty doc.css("[role=tab]")
-    assert_includes frueher, "Frühere Vereine"
-    assert_equal 2, frueher.scan("Die Grünen Bad Vöslau").size
-    assert_equal 2, frueher.scan("Familie Fabianek").size
-    assert_equal 1, frueher.scan("Familie Sztavinovszki").size
-    assert_equal 5, doc.css("#fruehere-vereine .grid > div").size
+    assert_includes abschnitt, "wurden zurückgezahlt"
+    assert_includes abschnitt, "lokale Energiegemeinschaft"
+    refute_includes doc.text, "Frühere Vereine"
+    assert_equal 2, abschnitt.scan("Die Grünen Bad Vöslau").size
+    assert_equal 2, abschnitt.scan("Familie Fabianek").size
+    assert_equal 1, abschnitt.scan("Familie Sztavinovszki").size
+    assert_equal 5, doc.css("#flugfeld-und-sooss .grid > div").size
     assert_includes doc.text, "EUR 45.000"
   end
 end
