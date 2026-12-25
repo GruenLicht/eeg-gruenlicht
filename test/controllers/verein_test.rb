@@ -27,7 +27,7 @@ class VereinTest < ActionDispatch::IntegrationTest
 
     assert_includes body, "1369683586"
     refute_match(/1608928219|1773880994/, body)
-    assert_includes body, "Die Vereine Flugfeld und Sooß haben ihren Betrieb mit 30. November 2026 beendet, ihre Mitglieder sind seit Dezember 2026 Teil der EEG Grünes-Licht-Bad-Vöslau."
+    assert_includes body, "Die EEGs Flugfeld und Sooß haben ihren Betrieb mit 30. November 2026 beendet, ihre Mitglieder sind seit Dezember 2026 Teil der EEG Grünes-Licht-Bad-Vöslau."
     refute_includes body, "aufgelöst"
     assert_empty doc.css("[role=tab]")
 
