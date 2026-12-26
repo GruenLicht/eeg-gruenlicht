@@ -108,6 +108,11 @@ mit angehängtem Buchstaben.
 
 Weitere Optionen: `--clean` (ohne Cache), `--arm` bzw. `--x86`, `--latest`.
 
+Ohne eigenen Rechner baut GitHub das Image: unter *Actions → Build image → Run workflow* den Tag
+eingeben. Der Ablauf (`.github/workflows/build-image.yml`) startet nur von Hand, baut den Stand von
+`main` mit demselben `build.sh` und überschreibt keinen vorhandenen Tag. Er braucht die beiden
+Repository-Secrets `DOCKERHUB_USERNAME` und `DOCKERHUB_TOKEN`.
+
 Alle Kubernetes-Objekte der Website (Deployment, Service, Ingress, Zertifikat) liegen in
 `kubernetes/eeg-website-deploy.yaml`. Zum Ausrollen wird nur das Image umgestellt, nicht das
 Manifest angewendet, weil das die im Cluster gesetzten Umgebungswerte überschreiben würde:
