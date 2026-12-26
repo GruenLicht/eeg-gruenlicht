@@ -47,7 +47,8 @@ class VereinTest < ActionDispatch::IntegrationTest
     assert_equal 2, abschnitt.scan("Die Grünen Bad Vöslau").size
     assert_equal 2, abschnitt.scan("Familie Fabianek").size
     assert_equal 1, abschnitt.scan("Familie Sztavinovszki").size
-    assert_equal 5, doc.css("#flugfeld-und-sooss .grid > div").size
+    assert_equal 1, abschnitt.scan("Familie Hein").size
+    assert_equal 6, doc.css("#flugfeld-und-sooss .grid > div").size
     assert_includes doc.text, "EUR 45.000"
   end
 end
