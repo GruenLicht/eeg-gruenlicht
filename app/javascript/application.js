@@ -262,6 +262,16 @@ function openServiceTabFromHash() {
     }
 }
 
+// Die Kopfzeile bleibt beim Scrollen stehen. Ein offenes Menü würde nach einem
+// Sprung auf derselben Seite das Ziel verdecken, daher nach dem Klick schließen.
+document.addEventListener("click", (event) => {
+    const link = event.target.closest(".mobile-menu-panel a")
+
+    if (link) {
+        link.closest("details").open = false
+    }
+})
+
 function initializePageInteractions() {
     initializeServiceTabs()
     openFaqFromHash()

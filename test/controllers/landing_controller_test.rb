@@ -55,6 +55,22 @@ class LandingControllerTest < ActionDispatch::IntegrationTest
     refute_includes response.body, "e10c2146-c551-4e73-8515-573c30be6c7e"
   end
 
+  test "member services keep the portal and link to app and Home Assistant" do
+    get root_url, headers: BROWSER_HEADERS
+
+    assert_response :success
+    assert_select "header.sticky", count: 1
+    assert_select "#service-tab-portal", text: "Mitglieder-Services"
+    assert_select "#portal h3", text: "Mitglieder-Services"
+    assert_select "#portal iframe[src=?]", "https://abrechnung.eeg-gruenlicht.at/portal"
+    assert_select "#portal a[href*=?]", "play.google.com"
+    assert_select "#portal a[href*=?]", "apps.apple.com"
+    assert_select "#portal a[href=?]", "https://github.com/GruenLicht/ha-eeg-gruenlicht", text: "Anleitung auf GitHub"
+    assert_equal [ "Auch als App", "Integration für Home Assistant", "Mitgliederportal" ],
+      css_select("#portal > div").map { |box| box.at_css("iframe") ? "Mitgliederportal" : box.at_css("p").text.squish.delete_suffix(" für Android und iPhone") }
+    refute_includes response.body, "Portalzugriff"
+  end
+
   test "start page hides the forum tab without FORUM_URL" do
     original = ENV["FORUM_URL"]
     ENV["FORUM_URL"] = nil
