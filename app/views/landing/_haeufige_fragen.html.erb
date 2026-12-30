@@ -65,7 +65,7 @@
 
                         <div class="mt-4 border-t border-slate-200 pt-4 text-sm leading-7 text-slate-600">
                             <p>
-                                Ob ein Standort teilnehmen kann, hängt davon ab, an welchem Umspannwerk der Zählpunkt angeschlossen ist. Neue Mitglieder nehmen wir in der EEG Bad Vöslau auf; Voraussetzung ist, dass Ihr Zählpunkt am <strong>Umspannwerk Baden</strong> angeschlossen ist. Das erkennen Sie an der Beauskunftungskennzahl Ihres Zählpunkts: Beginnt sie mit <strong>00BA21-</strong>, <strong>00BA22-</strong> oder <strong>00BA23-</strong>, ist eine Teilnahme möglich. (Die Beauskunftungskennzahl kann mit der eigenen Zählernummer <a href="https://www.wienernetze.at/beauskunftungskennzahl-abfragen" target="_blank" rel="noopener noreferrer" class="font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800">hier bei den Wiener Netzen abgefragt werden</a>.)
+                                Ob ein Standort teilnehmen kann, hängt davon ab, an welchem Umspannwerk der Zählpunkt angeschlossen ist. Voraussetzung ist, dass Ihr Zählpunkt am <strong>Umspannwerk Baden</strong> angeschlossen ist. Das erkennen Sie an der Beauskunftungskennzahl Ihres Zählpunkts: Beginnt sie mit <strong>00BA21-</strong>, <strong>00BA22-</strong> oder <strong>00BA23-</strong>, ist eine Teilnahme möglich. Die Beauskunftungskennzahl können Sie <a href="https://www.wienernetze.at/beauskunftungskennzahl-abfragen" target="_blank" rel="noopener noreferrer" class="font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800">hier bei den Wiener Netzen abfragen</a>. Sie brauchen dafür die letzten 13&nbsp;Stellen Ihrer Zählpunktnummer.
                             </p>
                         </div>
                     </details>
@@ -92,7 +92,7 @@
                             </p>
 
                             <p class="mt-4">
-                                Das lokale Verteilnetz und die Trafostation spielen ebenfalls eine Rolle. Deshalb lässt sich die Teilnahme nicht allein anhand der Adresse beurteilen. Die verlässlichste Grundlage ist die Beauskunftungskennzahl des eigenen Zählpunkts sowie die technische Bestätigung im Anmeldeprozess.
+                                Allein anhand der Adresse lässt sich die Teilnahme nicht beurteilen. Die verlässlichste Grundlage ist die Beauskunftungskennzahl des eigenen Zählpunkts sowie die technische Bestätigung im Anmeldeprozess.
                             </p>
                         </div>
                     </details>
@@ -145,6 +145,53 @@
                         </div>
                     </details>
 
+                    <details id="faq-teilnahmefaktor" class="group scroll-mt-28 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 shadow-sm">
+                        <summary class="disclosure-summary flex items-center justify-between gap-4 text-left">
+                            <h3 class="text-base font-semibold text-slate-900">
+                                Was ist der Teilnahmefaktor?
+                            </h3>
+
+                            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-300 bg-white text-lg font-medium text-green-700 transition group-open:rotate-45">
+                                +
+                            </span>
+                        </summary>
+
+                        <div class="mt-4 border-t border-slate-200 pt-4 text-sm leading-7 text-slate-600">
+                            <p>
+                                Der Teilnahmefaktor legt in Prozent fest, mit welchem Anteil Ihr Zählpunkt an einer
+                                Energiegemeinschaft teilnimmt. <strong>Sind Sie nur bei uns dabei, sind 100&nbsp;% richtig</strong>
+                                und Sie müssen sich nicht weiter darum kümmern.
+                            </p>
+
+                            <p class="mt-4">
+                                Wichtig wird er, wenn Sie mit demselben Zählpunkt auch anderswo Strom teilen: in einer weiteren
+                                Energiegemeinschaft oder über einen
+                                <%= link_to "Peer-to-Peer-Vertrag", "/blog/elwg-2026-was-sich-fuer-energiegemeinschaften-aendert", class: "font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800" %>,
+                                also direkt mit bestimmten Personen und ohne Verein. Möglich sind insgesamt bis zu fünf solche
+                                Teilnahmen, alle Faktoren zusammen dürfen höchstens 100&nbsp;% ergeben.
+                            </p>
+
+                            <p class="mt-4">
+                                Ein Beispiel: Sie nehmen mit 60&nbsp;% bei uns teil und mit 40&nbsp;% an einem Peer-to-Peer-Vertrag
+                                mit Ihrer Nachbarin. Verbrauchen Sie in einer Viertelstunde 0,5&nbsp;kWh, können höchstens
+                                0,3&nbsp;kWh aus unserer Gemeinschaft kommen und höchstens 0,2&nbsp;kWh von der Nachbarin. Bei
+                                Einspeiser:innen gilt der Faktor genauso für den eingespeisten Überschuss.
+                            </p>
+
+                            <p class="mt-4">
+                                100&nbsp;% heißt nicht, dass Ihr gesamter Strom aus der Gemeinschaft kommt. Was gerade nicht
+                                verfügbar ist, liefert wie gewohnt Ihr Stromlieferant.
+                            </p>
+
+                            <p class="mt-4">
+                                Ihren Faktor bei uns ändern Sie im Mitgliederportal oder in der App, wir geben die Änderung an den
+                                Netzbetreiber weiter. <strong>Kommt eine weitere Teilnahme dazu, senken Sie zuerst den Faktor bei
+                                uns.</strong> Die neue Teilnahme kann frühestens am nächsten Tag folgen, sonst wären es zusammen
+                                mehr als 100&nbsp;%.
+                            </p>
+                        </div>
+                    </details>
+
                     <details id="faq-preis" class="group scroll-mt-28 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 shadow-sm">
                         <summary class="disclosure-summary flex items-center justify-between gap-4 text-left">
                             <h3 class="text-base font-semibold text-slate-900">
@@ -184,8 +231,8 @@
                             </p>
 
                             <p class="mt-4">
-                                Für Einspeiser:innen soll der Preis attraktiv sein und liegt leicht über dem durchschnittlich bezahlten Einspeisetarif in Österreich. Für Bezieher:innen liegt der Energiepreis leicht
-                                unter typischen Marktpreisen. Zusätzlich reduziert sich beim Bezug von Energie aus der EEG das Netzentgelt, wodurch insgesamt ein günstigerer Strombezug möglich wird.
+                                Für Einspeiser:innen ist der Preis gut planbar: Der Marktpreis für PV-Strom schwankt stark und kann je nach Monat darunter oder darüber liegen. Für Bezieher:innen liegt der Energiepreis meist
+                                unter den üblichen Preisen der Stromlieferanten. Zusätzlich reduziert sich beim Bezug von Energie aus der EEG das Netzentgelt, wodurch insgesamt ein günstigerer Strombezug möglich wird.
                             </p>
                         </div>
                     </details>
@@ -215,8 +262,9 @@
                             </p>
 
                             <p class="mt-4">
-                                Details zu den reduzierten Netzentgelten finden Sie bei der
-                                <a href="https://www.e-control.at/gewerbe-newsletter-2/2021/-/asset_publisher/TdM8ACFVYDEA/content/vorteil-fur-erneuerbare-energie-gemeinschaften-ortsnetztarife" target="_blank" rel="noopener noreferrer" class="font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800">E-Control</a>. Weitere Informationen zu Netzebenen, der Grafik zu Energiegemeinschaften und der Nahbereichsabfrage finden Sie auf der Seite der <a href="https://energiegemeinschaften.gv.at/erneuerbare-energie-gemeinschaften-eeg/" target="_blank" rel="noopener noreferrer" class="font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800">Österreichischen Koordinationsstelle für Energiegemeinschaften</a>.
+                                Details finden Sie in unserem
+                                <%= link_to "Beitrag zu den Netzentgelten 2027", "/blog/netzentgelte-2027-eeg-abschlag", class: "font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800" %> und in der
+                                <a href="https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_381/BGBLA_2026_II_381.html" target="_blank" rel="noopener noreferrer" class="font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800">Verordnung der E-Control</a>. Weitere Informationen zu Netzebenen, der Grafik zu Energiegemeinschaften und der Nahbereichsabfrage finden Sie auf der Seite der <a href="https://energiegemeinschaften.gv.at/erneuerbare-energie-gemeinschaften-eeg/" target="_blank" rel="noopener noreferrer" class="font-medium text-green-700 underline decoration-green-300 underline-offset-2 hover:text-green-800">Österreichischen Koordinationsstelle für Energiegemeinschaften</a>.
                             </p>
                         </div>
                     </details>
@@ -249,8 +297,9 @@
                                 <li>
                                     <strong>Netzentgelt mit ermäßigtem Arbeitspreis:</strong> Für Strom aus der Gemeinschaft ist der
                                     Arbeitspreis des Netznutzungsentgelts im Regionalbereich, in dem unsere EEG liegt, niedriger:
-                                    <%= netz_ermaessigung_text %>. Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag entfallen
-                                    für diesen Strom. Das Netzentgelt verrechnet wie gewohnt Ihr Netzbetreiber
+                                    <%= netz_ermaessigung_text %>. Für diesen Strom entfällt die
+                                    Elektrizitätsabgabe. Auch der Erneuerbaren-Förderbeitrag entfällt, 2027 ist er allerdings
+                                    für alle ausgesetzt. Das Netzentgelt verrechnet wie gewohnt Ihr Netzbetreiber
                                     bzw. Stromlieferant, nicht die EEG.
                                 </li>
                             </ul>
@@ -300,7 +349,7 @@
                             </p>
 
                             <p class="mt-4">
-                                Unser Ziel ist keine kurzfristige Optimierung einzelner Viertelstundenpreise, sondern ein fairer, einfacher und transparenter Preis für Einspeiser:innen und Bezieher:innen innerhalb der lokalen Gemeinschaft.
+                                Unser Ziel ist keine kurzfristige Optimierung einzelner Viertelstundenpreise, sondern ein fairer, einfacher und transparenter Preis für Einspeiser:innen und Bezieher:innen innerhalb unserer Gemeinschaft.
                             </p>
                         </div>
                     </details>
@@ -318,7 +367,7 @@
 
                         <div class="mt-4 border-t border-slate-200 pt-4 text-sm leading-7 text-slate-600">
                             <p>
-                                Wir erstellen monatliche Abrechnungen. Darin ist für jeden Zählpunkt transparent aufgelistet, wie viel Strom im jeweiligen Zeitraum aus der EEG bezogen oder in die EEG eingespeist wurde und welcher Eurobetrag daraus entsteht.
+                                Wir erstellen monatliche Abrechnungen. Darin sehen Sie, wie viel Strom in der Gemeinschaft geteilt wurde. Ihre eigenen Werte und Beträge finden Sie jederzeit im Mitgliederportal und in der App.
                             </p>
 
                             <p class="mt-4">
@@ -459,7 +508,7 @@
 
                         <div class="mt-4 border-t border-slate-200 pt-4 text-sm leading-7 text-slate-600">
                             <p>
-                                Bitte unterschreiben Sie nichts, wenn wesentliche Punkte für Sie unklar sind. Wir wissen, dass die Vertragsunterlagen teilweise juristisch und technisch formuliert sind, obwohl die Grundidee der EEG eigentlich einfach ist.
+                                Bitte stimmen Sie nichts zu, solange wesentliche Punkte für Sie unklar sind. Wir wissen, dass die Vertragsunterlagen teilweise juristisch und technisch formuliert sind, obwohl die Grundidee der EEG eigentlich einfach ist.
                             </p>
 
                             <p class="mt-4">

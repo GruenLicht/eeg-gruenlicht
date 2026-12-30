@@ -73,7 +73,7 @@ Mittags im Sommer bringt EEG-Strom beim Netzentgelt also künftig kaum noch eine
 ## Was gleich bleibt
 
 - Der **Energiepreis** in der Gemeinschaft: 11 ct/kWh USt-frei, ohne Mitgliedsgebühr (Stand 6. November 2026, aktuelle Preise unter [Preise](/preise)).
-- Für EEG-Strom entfallen weiterhin **Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag**.
+- Für EEG-Strom entfallen weiterhin **Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag**. 2027 ist der Förderbeitrag für alle ausgesetzt.
 - Die **Abrechnung**: Die Netzentgelte verrechnet wie bisher Ihr Netzbetreiber, den Abschlag für den EEG-Anteil berücksichtigt er dabei. An unserer monatlichen Abrechnungsinformation ändert sich nichts.
 
 ## Unsere Einordnung

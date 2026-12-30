@@ -16,7 +16,7 @@ Die gute Nachricht vorweg: **Für Sie als Mitglied ändert sich im Alltag prakti
 
 - **Bestehende Energiegemeinschaften bleiben bestehen.** Sie müssen weder neu gegründet noch aufgelöst werden — sie werden in das neue Recht übergeführt. Was das für neue Mitglieder bedeutet, lesen Sie im nächsten Abschnitt.
 - **Reduzierte Netzentgelte** gelten weiterhin für den Strom, den Sie tatsächlich aus der EEG beziehen. Unsere Gemeinschaft liegt im *Regionalbereich*; dort sinkt der Arbeitspreis des Netznutzungsentgelts derzeit um **28 %** (ab 1. Jänner 2027 um 22 %, siehe [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag)).
-- **Steuerliche Vorteile:** Für EEG-Strom entfallen weiterhin Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag. Diese Begünstigung bleibt den Erneuerbare-Energie-Gemeinschaften vorbehalten.
+- **Steuerliche Vorteile:** Für EEG-Strom entfallen weiterhin Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag. Diese Begünstigung bleibt den Erneuerbare-Energie-Gemeinschaften vorbehalten. 2027 ist der Förderbeitrag für alle ausgesetzt.
 - **Ihre Daten:** Die Freigabe Ihrer Viertelstundenwerte erteilen weiterhin Sie selbst beim Netzbetreiber — niemand kann das stellvertretend für Sie erledigen.
 
 ## Was ist neu?

@@ -55,6 +55,28 @@ class LandingControllerTest < ActionDispatch::IntegrationTest
     refute_includes response.body, "e10c2146-c551-4e73-8515-573c30be6c7e"
   end
 
+  test "FAQ explains the participation factor right after the energy allocation" do
+    get root_url, headers: BROWSER_HEADERS
+
+    doc = Nokogiri::HTML(response.body)
+    ids = doc.css("details[id^=faq-]").map { |details| details["id"] }
+    assert_equal ids.index("faq-aufteilung") + 1, ids.index("faq-teilnahmefaktor")
+
+    text = doc.at_css("#faq-teilnahmefaktor").text.squish.tr("\u00a0", " ")
+    assert_includes text, "Sind Sie nur bei uns dabei, sind 100 % richtig"
+    assert_includes text, "Peer-to-Peer-Vertrag"
+    assert_includes text, "höchstens 100 % ergeben"
+  end
+
+  test "FAQ asks for the metering point number and speaks of one community" do
+    get root_url, headers: BROWSER_HEADERS
+
+    text = Nokogiri::HTML(response.body).css("details[id^=faq-]").text.squish.tr("\u00a0", " ")
+    assert_includes text, "die letzten 13 Stellen Ihrer Zählpunktnummer"
+    refute_includes text, "Zählernummer"
+    refute_includes text, "Neue Mitglieder nehmen wir in der EEG Bad Vöslau auf"
+  end
+
   test "member services keep the portal and link to app and Home Assistant" do
     get root_url, headers: BROWSER_HEADERS
 
