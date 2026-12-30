@@ -77,6 +77,16 @@ class LandingControllerTest < ActionDispatch::IntegrationTest
     refute_includes text, "Neue Mitglieder nehmen wir in der EEG Bad Vöslau auf"
   end
 
+  test "FAQ names both changes to the electricity levies in 2027" do
+    get root_url, headers: BROWSER_HEADERS
+
+    text = Nokogiri::HTML(response.body).at_css("#faq-gesamtkosten").text.squish.tr("\u00a0", " ")
+    assert_includes text, "Für diesen Strom entfallen auch Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag."
+    assert_includes text, "wieder von 0,1 auf 1,5 ct/kWh (netto)"
+    assert_includes text, "nach heutigem Stand (30. Dezember 2026) für alle ausgesetzt werden"
+    assert_includes text, "sinken die Abgaben für einen durchschnittlichen Haushalt dadurch nicht"
+  end
+
   test "member services keep the portal and link to app and Home Assistant" do
     get root_url, headers: BROWSER_HEADERS
 

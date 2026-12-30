@@ -54,7 +54,7 @@ Der Bereich **Ersparnis** rechnet für einen Monat vor, woraus sich „Ihr Vorte
 
 - **Energiepreis:** Was der Strom aus der Gemeinschaft gekostet hat, verglichen mit einem Vergleichspreis — standardmäßig dem österreichischen Durchschnittspreis laut E-Control.
 - **Netzentgelt:** Für Strom aus der Gemeinschaft gilt ein ermäßigter Netz-Arbeitspreis, bei uns im Regionalbereich derzeit 28 % weniger. Das Portal berücksichtigt dabei, dass Sie im Sommer zwischen 10 und 16 Uhr auch ohne Gemeinschaft weniger zahlen würden. Diese Ersparnis sehen Sie auf der Rechnung Ihres Netzbetreibers bzw. Stromlieferanten, nicht auf unserer.
-- **Erneuerbaren-Förderbeitrag:** Für Strom aus der Gemeinschaft entfällt er. 2027 ist er für alle ausgesetzt.
+- **Erneuerbaren-Förderbeitrag:** Für Strom aus der Gemeinschaft entfällt er. 2027 soll er nach heutigem Stand (30. Dezember 2026) für alle ausgesetzt werden, dann bringt dieser Punkt keinen Vorteil mehr. Dafür steigt die Elektrizitätsabgabe für Haushalte wieder von 0,1 auf 1,5 ct/kWh (netto). Auch sie entfällt für Strom aus der Gemeinschaft.
 - **Einspeisung:** Was Ihre Einspeisung an die Gemeinschaft gebracht hat, verglichen mit dem Marktpreis, den die OeMAG im selben Monat für PV-Strom gezahlt hätte.
 
 [![Ersparnis im September 2026: Energiepreis 1,08 €, Netzentgelt 0,21 €, Erneuerbaren-Förderbeitrag 0,14 €, Einspeisung im Vergleich zum OeMAG-Marktpreis 0,61 €, zusammen 2,04 €](/blog-assets/meine-energie/ersparnis.jpg){: loading="lazy"}](/blog-assets/meine-energie/ersparnis.jpg){: target="_blank" rel="noopener"}
