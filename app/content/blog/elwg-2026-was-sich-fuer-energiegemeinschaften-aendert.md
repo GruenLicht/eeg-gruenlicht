@@ -1,7 +1,7 @@
 ---
 title: "Das neue ElWG ist da: Was sich für unsere Energiegemeinschaft ändert"
 date: 2026-10-01
-updated: 2026-12-26
+updated: 2026-12-30
 author: Christoph Fabianek
 category: Recht & Regeln
 summary: "Seit 1. Oktober 2026 gilt das neue Elektrizitätswirtschaftsgesetz. Für Mitglieder unserer EEG ändert sich im Alltag wenig — rundherum aber einiges. Ein Überblick, was neu ist, was bleibt und was noch offen ist."
@@ -15,7 +15,7 @@ Die gute Nachricht vorweg: **Für Sie als Mitglied ändert sich im Alltag prakti
 ## Was bleibt gleich?
 
 - **Bestehende Energiegemeinschaften bleiben bestehen.** Sie müssen weder neu gegründet noch aufgelöst werden — sie werden in das neue Recht übergeführt. Was das für neue Mitglieder bedeutet, lesen Sie im nächsten Abschnitt.
-- **Reduzierte Netzentgelte** gelten weiterhin für den Strom, den Sie tatsächlich aus der EEG beziehen. Unsere Gemeinschaft liegt im *Regionalbereich*; dort sinkt der Arbeitspreis des Netznutzungsentgelts derzeit um **28 %** (laut Tarifentwurf ab 2027 um 22 %, siehe [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag)).
+- **Reduzierte Netzentgelte** gelten weiterhin für den Strom, den Sie tatsächlich aus der EEG beziehen. Unsere Gemeinschaft liegt im *Regionalbereich*; dort sinkt der Arbeitspreis des Netznutzungsentgelts derzeit um **28 %** (ab 1. Jänner 2027 um 22 %, siehe [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag)).
 - **Steuerliche Vorteile:** Für EEG-Strom entfallen weiterhin Elektrizitätsabgabe und Erneuerbaren-Förderbeitrag. Diese Begünstigung bleibt den Erneuerbare-Energie-Gemeinschaften vorbehalten.
 - **Ihre Daten:** Die Freigabe Ihrer Viertelstundenwerte erteilen weiterhin Sie selbst beim Netzbetreiber — niemand kann das stellvertretend für Sie erledigen.
 
@@ -56,13 +56,13 @@ Ob und ab wann diese Pflichten für unsere Gemeinschaft greifen, prüfen wir ger
 
 ## Was ist noch offen?
 
-- **Netzentgelte ab 2027:** Die Höhe der Reduktion legt die E-Control per Verordnung fest. Die neue Systemnutzungsentgelte-Verordnung soll voraussichtlich mit **1. Jänner 2027** in Kraft treten. Bis Ende 2026 erhalten nur Mitglieder lokaler und regionaler EEGs den reduzierten Netzarbeitspreis. Inzwischen liegt der Entwurf vor, siehe [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag).
+- **Netzentgelte ab 2027:** Die Höhe der Reduktion steht inzwischen fest, die neue Verordnung der E-Control tritt mit **1. Jänner 2027** in Kraft. Bis Ende 2026 erhalten nur Mitglieder lokaler und regionaler EEGs den reduzierten Netzarbeitspreis. Mehr dazu unter [Netzentgelte 2027](/blog/netzentgelte-2027-eeg-abschlag).
 - **Über Netzgrenzen hinweg:** Die neuen Möglichkeiten funktionieren vorerst nur mit Zählpunkten beim selben Netzbetreiber. Netzübergreifende Modelle sollen voraussichtlich ab **April 2027** möglich sein.
 - **Gemeinschaftsspeicher:** Ein gemeinsamer Batteriespeicher für die EEG ist derzeit noch nicht zulässig. Die E-Control soll dafür erst standardisierte Messkonzepte festlegen.
 
 ## Unser Fazit
 
-Das ElWG stärkt die gemeinsame Nutzung von Energie und macht viele Abläufe klarer. Für unsere Mitglieder heißt das vor allem: weitermachen wie bisher. Sobald die neuen Netzentgelte für 2027 feststehen, melden wir uns mit einem Update.
+Das ElWG stärkt die gemeinsame Nutzung von Energie und macht viele Abläufe klarer. Für unsere Mitglieder heißt das vor allem: weitermachen wie bisher. Die Netzentgelte für 2027 stehen inzwischen fest, mehr dazu im [Beitrag zu den Netzentgelten 2027](/blog/netzentgelte-2027-eeg-abschlag).
 
 ---
 

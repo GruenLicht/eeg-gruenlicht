@@ -1,7 +1,7 @@
 ---
 title: "Über 40 Gäste beim Community-Treffen: Mehr als günstiger Strom"
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-30
 author: Christoph Fabianek
 category: Gemeinschaft
 summary: "Am 19. November trafen sich mehr als 40 Mitglieder und Interessierte im Weingut Herzog. Ein Rückblick: was wir gemeinsam erreicht haben, was sich 2027 ändert, was Portal und App heute schon können — und ein Aufruf an alle, die Home Assistant nutzen."
@@ -15,7 +15,7 @@ Am Donnerstag, 19. November, war es im Weingut Herzog in der Brunngasse richtig 
 Volles Haus im Weingut Herzog.
 {: .blog-caption}
 
-**Zum Nachlesen:** die [Folien des Abends als PDF](/blog-assets/community-treffen-november-2026/folien-community-treffen-2026-11-19.pdf){: target="_blank" rel="noopener"} (0,7 MB) und [weitere Fotos auf unserer Facebook-Seite](https://www.facebook.com/eeg.gruenlicht/posts/pfbid0Aj55na5nf8GAbwkRCoxVQo5QRwSPzLhCEKzuP4sk9SPiLJAvoiCDnsaV6Msc6nycl){: target="_blank" rel="noopener"}.
+**Zum Nachlesen:** die [Folien des Abends als PDF](/blog-assets/community-treffen-november-2026/folien-community-treffen-2026-11-19.pdf){: target="_blank" rel="noopener"} (0,7 MB) und [weitere Fotos auf unserer Facebook-Seite](https://www.facebook.com/eeg.gruenlicht/posts/pfbid0Aj55na5nf8GAbwkRCoxVQo5QRwSPzLhCEKzuP4sk9SPiLJAvoiCDnsaV6Msc6nycl){: target="_blank" rel="noopener"}. **Nachtrag:** Die Folien nennen noch den 1. Dezember 2027 als Beginn des Leistungspreises. Richtig ist der 1. Jänner 2028.
 {: .blog-info}
 
 ## Was wir gemeinsam erreicht haben

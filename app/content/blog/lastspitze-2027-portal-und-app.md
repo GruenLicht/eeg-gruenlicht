@@ -1,32 +1,32 @@
 ---
-title: "Ab 2027 zählt die Lastspitze: Was das bedeutet — und wo Sie Ihre sehen"
+title: "Ab 2028 zählt die Lastspitze: Was das bedeutet — und wo Sie Ihre sehen"
 date: 2026-10-10
-updated: 2026-12-26
+updated: 2026-12-30
 author: Christoph Fabianek
 category: Abrechnung
-summary: "Ab 2027 hängt das Netzentgelt auch davon ab, wie viel Strom Sie gleichzeitig beziehen. Wir erklären, was sich ändert, was das für EEG-Mitglieder heißt — und zeigen unseren Mitgliedern ihre eigene Lastspitze schon heute im Portal und in der App."
+summary: "Ab 1. Jänner 2028 hängt das Netzentgelt in Bad Vöslau auch davon ab, wie viel Strom Sie gleichzeitig beziehen. Wir erklären, was sich ändert, was das für EEG-Mitglieder heißt — und zeigen unseren Mitgliedern ihre eigene Lastspitze schon heute im Portal und in der App."
 draft: false
 ---
 
-**Aktualisiert am 7. November 2026:** Tarifentwurf 2027 und das neue Mitgliederportal eingearbeitet.
+**Aktualisiert am 30. Dezember 2026:** Die Wiener Netze stellen erst mit 1. Jänner 2028 auf den Leistungspreis um.
 {: .blog-info}
 
-Bisher war beim Netzentgelt vor allem eines entscheidend: **wie viel** Strom Sie im Jahr verbrauchen. Ab 2027 kommt eine zweite Frage dazu: **wie viel gleichzeitig.** Wer viele große Geräte zur selben Zeit laufen lässt, belastet das Netz stärker — und soll dafür künftig mehr beitragen.
+Bisher war beim Netzentgelt vor allem eines entscheidend: **wie viel** Strom Sie im Jahr verbrauchen. Ab 2028 kommt eine zweite Frage dazu: **wie viel gleichzeitig.** Wer viele große Geräte zur selben Zeit laufen lässt, belastet das Netz stärker — und soll dafür künftig mehr beitragen.
 
-Damit unsere Mitglieder nicht bis zur ersten Netzrechnung 2027 warten müssen, um zu sehen, wo sie stehen, zeigen wir ihnen ihre Lastspitze im Mitgliederportal und in unserer App.
+Damit unsere Mitglieder nicht bis zur ersten Netzrechnung 2028 warten müssen, um zu sehen, wo sie stehen, zeigen wir ihnen ihre Lastspitze im Mitgliederportal und in unserer App.
 
-## Was ändert sich 2027?
+## Was ändert sich 2028?
 
-Die Grundlage ist inzwischen beschlossen: Die [Systemnutzungsentgelte-Grundsatzverordnung](https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_299/BGBLA_2026_II_299.html) der E-Control (BGBl. II Nr. 299/2026) gilt ab **1. Jänner 2027**. Sobald Ihr Netzbereich umgestellt hat (dazu gleich mehr), gilt:
+Die Grundlage ist inzwischen beschlossen: Die [Systemnutzungsentgelte-Grundsatzverordnung](https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_299/BGBLA_2026_II_299.html) der E-Control (BGBl. II Nr. 299/2026) gilt ab **1. Jänner 2027**. Der Leistungspreis kommt aber erst mit der Umstellung Ihres Netzbereichs, in Bad Vöslau mit **1. Jänner 2028**. Ab dann gilt:
 
 - Das Netznutzungsentgelt besteht aus einem **Arbeitspreis** (je kWh) und einem **Leistungspreis** (je kW). Die bisherige Pauschale fällt dann weg.
 - Bemessen wird der Leistungspreis an Ihrer **Lastspitze**: der höchsten durchschnittlichen Viertelstunden-Leistung des Kalendermonats, die Sie laut Smart Meter aus dem Netz beziehen.
 - Bis **10 kW** gilt ein günstigerer Preis je kW, für den Teil darüber ein höherer — laut Tarifentwurf in jedem Netzbereich rund das **1,5-Fache**.
 - Verrechnet werden mindestens **2 kW**, auch wenn Ihre Spitze darunter liegt.
 
-**Umstellung je Netzbereich:** Anschlüsse ohne Leistungsmessung — also die meisten Haushalte — zahlen bis zur Umstellung ihres Netzbereichs ein Übergangsentgelt: eine Pauschale von **82,80 € pro Jahr** (netto, darin ist das bisherige Messentgelt enthalten) plus Arbeitspreis. Vorgesehen ist die Umstellung mit 1. Dezember 2027; je Netzbereich kann der Zeitpunkt anders festgelegt werden, spätestens ab 1. Juli 2028 gilt der Leistungspreis für alle. Wann unser Netzbereich umstellt, steht noch nicht fest.
+**Umstellung je Netzbereich:** Die Netzbereiche Wien und Burgenland stellen mit **1. Jänner 2028** um ([BGBl. II Nr. 372/2026](https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_372/BGBLA_2026_II_372.html)). Im ganzen Jahr 2027 zahlen Haushalte ohne Leistungsmessung eine Pauschale von **82,80 €** (netto, darin ist das bisherige Messentgelt enthalten) plus Arbeitspreis. In einzelnen anderen Netzbereichen gilt der Leistungspreis schon früher, spätestens ab 1. Juli 2028 gilt er überall.
 
-Die Preise legt die Regulierungskommission der E-Control in einer eigenen Tarifverordnung fest, je Netzbereich unterschiedlich. Dazu liegt seit Ende Oktober 2026 der Begutachtungsentwurf der Systemnutzungsentgelte-Tarife-Verordnung 2027 (SNE-T-V 2027) vor; die Kundmachung wird gegen Ende 2026 erwartet. Nach dem Entwurf gilt nach der Umstellung auf Netzebene 7 (alle Beträge netto ohne Umsatzsteuer, Entwurf, kann sich noch ändern):
+Die Preise legt die Regulierungskommission der E-Control in einer eigenen Tarifverordnung fest, je Netzbereich unterschiedlich. Die Preise für 2028 werden erst Ende 2027 festgelegt. Einen Anhaltspunkt gibt der Begutachtungsentwurf vom Oktober 2026. Danach würde nach der Umstellung auf Netzebene 7 gelten (netto ohne Umsatzsteuer, Entwurf, kann sich noch ändern):
 
 - **Netzbereich Wien** (Wiener Netze, dazu gehört unsere EEG in Bad Vöslau): Leistungspreis **29,52 € pro kW und Jahr** bis 10 kW (2,46 € im Monat) und **44,28 €** für den Teil darüber (3,69 € im Monat); Arbeitspreis **5,58 ct/kWh**, in den günstigeren Zeitfenstern (siehe unten) 80 % davon, also 4,46 ct/kWh. Dazu kommt ein Netzverlustentgelt von 0,588 ct/kWh, das getrennt verrechnet wird.
 - **Netzbereich Burgenland** (Netz Burgenland): Leistungspreis **40,80 €** bzw. **61,20 € pro kW und Jahr**, Arbeitspreis **6,60 ct/kWh**, in den günstigeren Zeitfenstern ebenfalls 80 % davon.
@@ -44,7 +44,7 @@ Eine Viertelstunde mit durchschnittlich 10 kW entspricht 2,5 kWh. Zur Orientieru
 
 ## Was heißt das für EEG-Mitglieder?
 
-Die Ermäßigung der Energiegemeinschaft wirkt beim **Arbeitspreis**: Für Strom, den Sie aus der EEG beziehen, sinkt er bei uns im Regionalbereich derzeit um 28 %, laut Tarifentwurf ab 2027 um 22 % (mehr dazu im [Beitrag zu den Netzentgelten 2027](/blog/netzentgelte-2027-eeg-abschlag)).
+Die Ermäßigung der Energiegemeinschaft wirkt beim **Arbeitspreis**: Für Strom, den Sie aus der EEG beziehen, sinkt er bei uns im Regionalbereich derzeit um 28 %, ab 1. Jänner 2027 um 22 % (mehr dazu im [Beitrag zu den Netzentgelten 2027](/blog/netzentgelte-2027-eeg-abschlag)).
 
 Ihre **Lastspitze** senkt EEG-Strom dagegen nicht. Nach der Grundsatzverordnung wird geteilter Strom nur dann von der Spitze abgezogen, wenn er über gemeinsame Leitungen im selben Haus bzw. am selben Standort geteilt wird — nicht, wenn er wie bei regionalen Gemeinschaften (also auch unserer) über das öffentliche Netz fließt.
 
@@ -111,4 +111,4 @@ Eine Einschränkung: Viertelstundenwerte haben wir seit dem Frühjahr 2026, bei 
 
 ## Wie geht es weiter?
 
-Sobald die Tarifverordnung mit den endgültigen Preisen kundgemacht ist und feststeht, wann unser Netzbereich umstellt, aktualisieren wir diesen Beitrag. Fragen zu Ihrer Lastspitze beantworten wir gerne.
+Sobald die Preise für 2028 feststehen, voraussichtlich Ende 2027, aktualisieren wir diesen Beitrag. Fragen zu Ihrer Lastspitze beantworten wir gerne.

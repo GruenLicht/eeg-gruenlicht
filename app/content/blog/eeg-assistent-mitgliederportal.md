@@ -1,18 +1,21 @@
 ---
 title: "Der EEG-Assistent im Mitgliederportal: Fragen Sie Ihre eigenen Energiedaten"
 date: 2026-11-07
-updated: 2026-12-26
+updated: 2026-12-30
 author: Christoph Fabianek
 category: Digitales
 summary: "Der EEG-Assistent im Mitgliederportal ist eine KI, mit der Sie sich über Ihre eigenen Energiedaten unterhalten — betrieben auf einem eigenen Rechner in Bad Vöslau statt bei einem Cloud-Anbieter. Er rechnet aus, wie viel Strom aus der Gemeinschaft kam, wann Ihre Lastspitze war und was Sie das Netz 2027 kostet, und merkt sich auf Wunsch, was Sie ihm über Ihren Haushalt erzählen."
 draft: false
 ---
 
+**Aktualisiert am 30. Dezember 2026:** Die Wiener Netze stellen erst mit 1. Jänner 2028 auf den Leistungspreis um.
+{: .blog-info}
+
 Im Mitgliederportal steht Ihnen der **EEG-Assistent** zur Seite: eine künstliche Intelligenz, mit der Sie sich in Alltagssprache über Ihre eigenen Energiedaten unterhalten können. Sie stellen Ihre Frage, er sucht die passenden Werte aus Ihren Messdaten, rechnet nach und antwortet in ganzen Sätzen — persönlich für Ihren Haushalt, und auf Nachfragen geht er ein.
 
 Das Besondere: Die KI läuft nicht bei einem Cloud-Anbieter, sondern auf einem eigenen, sparsamen Rechner bei uns in Bad Vöslau — mit Strom aus unserer Energiegemeinschaft. Welche Technik dahintersteckt, zeigen wir im [Beitrag über unsere eigene KI](/blog/eeg-assistent).
 
-Besonders nützlich ist das beim Netzentgelt. Ab 2027 kommt dort eine neue Frage dazu: Wie viel Strom beziehen Sie **gleichzeitig**? Sobald Ihr Netzbereich auf den Leistungspreis umgestellt hat, zählt die höchste Viertelstunde im Monat (mehr dazu im [Beitrag zur Lastspitze](/blog/lastspitze-2027-portal-und-app)). Die Antwort steckt in Ihren Messdaten — aber wer liest schon gerne Tabellen mit Tausenden Viertelstundenwerten? Hier zeigen wir, was der Assistent kann — und wo seine Grenzen sind.
+Besonders nützlich ist das beim Netzentgelt. Ab 2028 kommt dort eine neue Frage dazu: Wie viel Strom beziehen Sie **gleichzeitig**? Mit 1. Jänner 2028 stellen die Wiener Netze auf den Leistungspreis um, dann zählt die höchste Viertelstunde im Monat (mehr dazu im [Beitrag zur Lastspitze](/blog/lastspitze-2027-portal-und-app)). Die Antwort steckt in Ihren Messdaten — aber wer liest schon gerne Tabellen mit Tausenden Viertelstundenwerten? Hier zeigen wir, was der Assistent kann — und wo seine Grenzen sind.
 
 ## So öffnen Sie den EEG-Assistenten
 
@@ -52,7 +55,7 @@ Wie viel Ihres Strombezugs kam aus der Gemeinschaft? Diese Eigendeckung rechnet 
 
 ### Ihre Lastspitze
 
-Ab der Umstellung zählt beim Netzentgelt die höchste Viertelstunde im Monat (Leistungspreis); für den Teil über 10 kW gilt rund das 1,5-Fache. Diese Regelung gilt noch nicht. Vorgesehen ist die Umstellung mit 1. Dezember 2027; je Netzbereich kann der Zeitpunkt anders festgelegt werden, spätestens ab 1. Juli 2028 gilt der Leistungspreis für alle. Bis dahin zahlen Haushalte ohne Leistungsmessung ein Übergangsentgelt mit Pauschale.
+Ab 1. Jänner 2028 zählt beim Netzentgelt die höchste Viertelstunde im Monat (Leistungspreis); für den Teil über 10 kW gilt laut Entwurf rund das 1,5-Fache. Im ganzen Jahr 2027 zahlen Haushalte ohne Leistungsmessung noch eine Pauschale und den Arbeitspreis.
 
 Der Assistent nennt Ihnen je Monat Ihre höchste Viertelstundenleistung in kW, wann sie war und was sie nach dem Tarifentwurf kosten würde.
 
@@ -84,19 +87,19 @@ Einzelne Geräte sieht er dabei nicht, nur den Bezug am Zähler; was Ihre PV-Anl
 
 ### Was kostet mich das Netz 2027?
 
-Auf diese Frage rechnet der Assistent Ihren Verbrauch der vorhandenen vollständigen Monate dreimal: nach dem Tarif 2026, für 2027 vor der Umstellung (Übergangsentgelt) und für 2027 nach der Umstellung (Leistungspreis und Arbeitspreis). Dabei berücksichtigt er die günstigeren Zeitfenster für den Arbeitspreis: im Sommer (April bis September) von 10 bis 16 Uhr, im Winter (Oktober bis März) von 23 bis 5 Uhr — das Winterfenster gilt erst ab Oktober 2027.
+Auf diese Frage rechnet der Assistent Ihren Verbrauch der vorhandenen vollständigen Monate dreimal: nach dem Tarif 2026, nach dem Tarif 2027 (Pauschale und Arbeitspreis) und nach dem neuen Tarif ab 2028 (Leistungspreis und Arbeitspreis). Dabei berücksichtigt er die günstigeren Zeitfenster für den Arbeitspreis: im Sommer (April bis September) von 10 bis 16 Uhr, im Winter (Oktober bis März) von 23 bis 5 Uhr — das Winterfenster gilt erst ab Oktober 2027.
 
-Für Strom aus der Gemeinschaft rechnet er den ermäßigten Arbeitspreis ein: nach dem Tarifentwurf 22 % weniger für regionale Gemeinschaften wie unsere (mehr dazu im [Beitrag zu den Netzentgelten 2027](/blog/netzentgelte-2027-eeg-abschlag)). In den günstigeren Zeitfenstern gilt der jeweils günstigere Preis — für Strom aus der Gemeinschaft also der ermäßigte. Wichtig: Strom aus der Gemeinschaft senkt den Leistungspreis nicht, ermäßigt wird nur der Arbeitspreis.
+Für Strom aus der Gemeinschaft rechnet er den ermäßigten Arbeitspreis ein: ab 2027 22 % weniger für regionale Gemeinschaften wie unsere (mehr dazu im [Beitrag zu den Netzentgelten 2027](/blog/netzentgelte-2027-eeg-abschlag)). In den günstigeren Zeitfenstern gilt der jeweils günstigere Preis — für Strom aus der Gemeinschaft also der ermäßigte. Wichtig: Strom aus der Gemeinschaft senkt den Leistungspreis nicht, ermäßigt wird nur der Arbeitspreis.
 
 > **Sie:** Was kostet mich das Netz 2027?
 >
-> **EEG-Assistent, zum Beispiel:** Für Juni bis Oktober 2026 (5 vollständige Monate): Tarif 2026 rund 50 €, 2027 ohne Umstellung rund 49 €, 2027 mit Umstellung rund 62 €. Die Umstellung bedeutet für Sie rund 12 € mehr.
+> **EEG-Assistent, zum Beispiel:** Für Juni bis Oktober 2026 (5 vollständige Monate): Tarif 2026 rund 50 €, Tarif 2027 rund 49 €, neuer Tarif ab 2028 rund 62 €. Ab 2028 zahlen Sie damit rund 12 € mehr als 2027.
 
 Die Beträge sind netto ohne Umsatzsteuer, ohne Netzverlustentgelt und Abgaben. Damit der Vergleich fair ist, enthält der Wert für 2026 das Messentgelt (höchstens 2,40 € im Monat); ab 2027 gibt es kein eigenes Messentgelt mehr, es ist im Netzentgelt enthalten.
 
 [![Antwort des EEG-Assistenten auf „Was kostet mich das Netz 2027?": Tarif 2026 50,02 €, 2027 ohne Umstellung 49,42 €, 2027 mit Umstellung 61,69 €, dazu Hinweise zur Umstellung](/blog-assets/eeg-assistent-mitgliederportal/assistent-netzkosten-2027.jpg){: loading="lazy"}](/blog-assets/eeg-assistent-mitgliederportal/assistent-netzkosten-2027.jpg){: target="_blank" rel="noopener"}
 
-Der Netzkostenvergleich im Portal: dreimal derselbe Verbrauch, nach drei Tarifen gerechnet.
+Der Netzkostenvergleich im Portal: dreimal derselbe Verbrauch, nach drei Tarifen gerechnet. Das Bild nennt noch den früheren Termin 1. Dezember 2027, richtig ist der 1. Jänner 2028.
 {: .blog-caption}
 
 
@@ -106,7 +109,7 @@ Fragen zu Regeln, Netzentgelten, Begriffen, zur Abrechnung oder zur Teilnahme be
 
 > **Sie:** Was ist der Unterschied zwischen Leistungspreis und Arbeitspreis?
 >
-> **EEG-Assistent, zum Beispiel:** Der Arbeitspreis richtet sich danach, wie viel Strom Sie insgesamt beziehen (je kWh), der Leistungspreis nach Ihrer höchsten Viertelstunde im Monat (je kW). Quelle: „Ab 2027 zählt die Lastspitze" vom 10. Oktober 2026.
+> **EEG-Assistent, zum Beispiel:** Der Arbeitspreis richtet sich danach, wie viel Strom Sie insgesamt beziehen (je kWh), der Leistungspreis nach Ihrer höchsten Viertelstunde im Monat (je kW). Quelle: „Ab 2028 zählt die Lastspitze" vom 10. Oktober 2026.
 
 ## „Meine Angaben" und „Empfehlungen"
 
@@ -143,7 +146,7 @@ Im Menüpunkt **„Empfehlungen"** stehen Vorschläge, die zu Ihrem Haushalt pas
 
 - **Keine Werte für heute** und keine Werte anderer Mitglieder.
 - **Keine einzelnen Geräte:** Er sieht nur den Bezug am Zähler und verhindert keine Spitze im Moment.
-- **Keine verbindlichen Preise.** Alle Euro-Beträge zur Lastspitze und zu den Netzkosten 2027 beruhen auf dem Entwurf der Netztarife 2027 und können sich noch ändern.
+- **Keine verbindlichen Preise.** Die Netztarife 2027 sind beschlossen. Der Assistent rechnet noch mit den Werten aus dem Entwurf, die leicht abweichen. Die Preise für 2028 stehen erst Ende 2027 fest.
 - **Keine Abrechnung.** Unter dem Eingabefeld steht: „Antworten erzeugt eine KI, sie können Fehler enthalten. Maßgeblich sind Ihre Abrechnungen." Kommt Ihnen eine Antwort seltsam vor, prüfen Sie sie im Portal nach.
 
 Damit er sich nicht verrechnet, rechnet der Assistent nicht „im Kopf": Zahlen nennt er nur aus Ihren Daten und aus den Berechnungen dahinter.
@@ -163,7 +166,7 @@ Damit er sich nicht verrechnet, rechnet der Assistent nicht „im Kopf": Zahlen 
 Die Viertelstundenwerte kommen mit einigen Tagen Verzögerung vom Netzbetreiber; die Werte der letzten Wochen sind noch vorläufig.
 
 **Warum steht überall „Tarifentwurf"?**
-Die Preise ab 2027 legt die E-Control in einer Tarifverordnung fest, die derzeit erst als Entwurf vorliegt. Alle Euro-Beträge zur Lastspitze und zu den Netzkosten 2027 können sich also noch ändern.
+Die Netztarife 2027 sind beschlossen. Der Assistent rechnet noch mit den Werten aus dem Entwurf, die leicht abweichen. Die Preise für 2028 stehen erst Ende 2027 fest.
 
 **Senkt mein Strom aus der Gemeinschaft die Lastspitze?**
 Nein, bei regionalen Gemeinschaften wie unserer nicht. Ermäßigt wird nur der Arbeitspreis. Anders ist es mit einer eigenen PV-Anlage: Was sie gerade erzeugt und Sie direkt verbrauchen, beziehen Sie nicht aus dem Netz — das senkt auch Ihre gemessene Spitze, solange die Sonne scheint.

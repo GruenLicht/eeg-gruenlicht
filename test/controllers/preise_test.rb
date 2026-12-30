@@ -79,7 +79,7 @@ class PreiseTest < ActionDispatch::IntegrationTest
     assert_includes response.body, %(id="faq-gesamtkosten")
     assert_includes body, "Was kostet mich eine kWh aus der Energiegemeinschaft insgesamt?"
     assert_includes body, "20 × 11 ct = 2,20 €"
-    assert_includes body, "2026 um 28 %, nach dem Tarifentwurf für 2027 um 22 %"
+    assert_includes body, "2026 um 28 %, ab 1. Jänner 2027 um 22 %"
   end
 
   test "unterschiedliche Preise für Bezug und Einspeisung werden nicht als gleich ausgegeben" do

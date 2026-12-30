@@ -1,11 +1,15 @@
 ---
 title: "„Meine Energie“: Was Ihnen das Mitgliederportal über Ihren Strom verrät"
 date: 2026-11-07
+updated: 2026-12-30
 author: Christoph Fabianek
 category: Digitales
 summary: "Wie viel Strom kam aus der Gemeinschaft, was haben Sie dadurch gespart, wie hoch war Ihre Lastspitze und was würde das neue Netzentgelt kosten? Der Menüpunkt „Meine Energie“ im Mitgliederportal beantwortet das für jedes Mitglied mit den eigenen Messdaten — für ein Jahr, einen Monat oder einen einzelnen Tag."
 draft: false
 ---
+
+**Aktualisiert am 30. Dezember 2026:** Die Wiener Netze stellen erst mit 1. Jänner 2028 auf den Leistungspreis um.
+{: .blog-info}
 
 Wer bei uns Mitglied ist, bekommt jeden Monat eine [Abrechnungsinformation](/blog/abrechnung-erklaert). Wer genauer wissen will, wie es um den eigenen Strom steht, findet im [Mitgliederportal](https://abrechnung.eeg-gruenlicht.at/portal) jetzt alles an einem Ort: im Menüpunkt **„Meine Energie"**. Er ist das Erste, was Sie nach der Anmeldung sehen.
 
@@ -71,7 +75,7 @@ Der Bereich **Lastspitze** zeigt Ihre höchste Viertelstunde im gewählten Monat
 Die Lastspitze eines Monats mit den drei höchsten Tagen.
 {: .blog-caption}
 
-Mit **„Verlauf der letzten 12 Monate und alle Viertelstunden anzeigen"** öffnet sich die ausführliche Ansicht mit den Monatsspitzen eines ganzen Jahres und einer Übersicht aller Viertelstunden. Warum die Lastspitze ab 2027 zählt und wie Sie sie klein halten, erklären wir im [Beitrag zur Lastspitze](/blog/lastspitze-2027-portal-und-app).
+Mit **„Verlauf der letzten 12 Monate und alle Viertelstunden anzeigen"** öffnet sich die ausführliche Ansicht mit den Monatsspitzen eines ganzen Jahres und einer Übersicht aller Viertelstunden. Warum die Lastspitze ab 2028 zählt und wie Sie sie klein halten, erklären wir im [Beitrag zur Lastspitze](/blog/lastspitze-2027-portal-und-app).
 
 ## Ausblick: Was das neue Netzentgelt für Sie bedeutet
 
@@ -79,14 +83,14 @@ Der Bereich **Ausblick** rechnet Ihr Netzentgelt für einen Monat zweimal: so, w
 
 [![Ausblick für September 2026: heute 14,78 €, neues Modell 14,15 €, Unterschied −0,63 €, mit Aufschlüsselung und einem Tipp zur Lastspitze](/blog-assets/meine-energie/ausblick.jpg){: loading="lazy"}](/blog-assets/meine-energie/ausblick.jpg){: target="_blank" rel="noopener"}
 
-Heute und nach dem neuen Modell — Monat für Monat mit Ihren eigenen Werten.
+Heute und nach dem neuen Modell — Monat für Monat mit Ihren eigenen Werten. Das Bild nennt noch den früheren Termin 1. Dezember 2027, richtig ist der 1. Jänner 2028.
 {: .blog-caption}
 
-Dazu nennt das Portal, was derselbe Monat mit dem Übergangsentgelt kosten würde, das bis zur Umstellung Ihres Netzbereichs gilt. Und es gibt einen **Tipp**: wie viel weniger Sie gezahlt hätten, wenn Ihre höchste Viertelstunde nur so hoch gewesen wäre wie die Spitze Ihres zweithöchsten Tages.
+Dazu nennt das Portal, was derselbe Monat mit dem Übergangsentgelt kosten würde, das im ganzen Jahr 2027 gilt. Und es gibt einen **Tipp**: wie viel weniger Sie gezahlt hätten, wenn Ihre höchste Viertelstunde nur so hoch gewesen wäre wie die Spitze Ihres zweithöchsten Tages.
 
 In der Jahresansicht zählt der Ausblick alle vollständigen Monate zusammen. Das Ergebnis kann anders ausfallen als in einem einzelnen Monat: Im Beispiel ist der September im neuen Modell um 0,63 € günstiger, über sieben Monate (März bis September 2026) ergibt die Simulation dagegen 20,80 € mehr. Bei diesem Haushalt mit wenig Bezug wiegt der Leistungspreis (88,80 €) schwerer, als Pauschale und Messentgelt heute (zusammen 57,70 €) kosten.
 
-Alle Beträge im Ausblick beruhen auf dem Entwurf der Netztarife 2027 und können sich noch ändern. Das neue Modell gilt erst ab der Umstellung Ihres Netzbereichs.
+Alle Beträge im Ausblick beruhen auf dem Entwurf der Netztarife 2027 und können sich noch ändern. Das neue Modell gilt in Bad Vöslau erst ab 1. Jänner 2028.
 {: .blog-info}
 
 ## Gemeinschaft: Sie und die EEG im Vergleich
@@ -104,7 +108,7 @@ Was Autarkie und Eigenverbrauch bedeuten, erklären wir im [Beitrag zur Abrechnu
 
 - **Gewohnheiten erkennen:** In der Monats- und Tagesansicht sehen Sie, wann Sie viel Strom brauchen — und ob das zu den sonnigen Stunden passt.
 - **Den eigenen Vorteil nachvollziehen:** Die Ersparnis zeigt Euro für Euro, was die Gemeinschaft Ihnen bringt.
-- **Sich auf 2027 vorbereiten:** Lastspitze und Ausblick zeigen, ob das neue Netzentgelt für Sie günstiger oder teurer wird und welche Viertelstunde den Ausschlag gibt.
+- **Sich auf 2028 vorbereiten:** Lastspitze und Ausblick zeigen, ob das neue Netzentgelt für Sie günstiger oder teurer wird und welche Viertelstunde den Ausschlag gibt.
 
 Konkrete Vorschläge für Ihren Haushalt finden Sie gleich daneben im Menüpunkt **„Empfehlungen"**.
 

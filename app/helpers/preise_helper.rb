@@ -8,7 +8,7 @@ module PreiseHelper
   # Werte der Systemnutzungsentgelte-Verordnung — bei einer neuen Verordnung
   # nur hier anpassen.
   NETZ_ERMAESSIGUNG_REGIONAL = { jahr: 2026, prozent: 28 }.freeze
-  NETZ_ERMAESSIGUNG_REGIONAL_ENTWURF = { jahr: 2027, prozent: 22 }.freeze
+  NETZ_ERMAESSIGUNG_REGIONAL_NEU = { jahr: 2027, prozent: 22 }.freeze
 
   BEISPIEL_KWH = 20
 
@@ -91,8 +91,8 @@ module PreiseHelper
 
   def netz_ermaessigung_text
     jetzt = NETZ_ERMAESSIGUNG_REGIONAL
-    entwurf = NETZ_ERMAESSIGUNG_REGIONAL_ENTWURF
-    "#{jetzt[:jahr]} um #{jetzt[:prozent]}&nbsp;%, nach dem Tarifentwurf für #{entwurf[:jahr]} um #{entwurf[:prozent]}&nbsp;%".html_safe
+    neu = NETZ_ERMAESSIGUNG_REGIONAL_NEU
+    "#{jetzt[:jahr]} um #{jetzt[:prozent]}&nbsp;%, ab 1. Jänner #{neu[:jahr]} um #{neu[:prozent]}&nbsp;%".html_safe
   end
 
   def gebuehr_text(gebuehr)

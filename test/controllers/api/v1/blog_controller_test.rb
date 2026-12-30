@@ -43,7 +43,7 @@ class Api::V1::BlogControllerTest < ActionDispatch::IntegrationTest
     assert_equal post.slug, body["slug"]
     assert_equal post.title, body["title"]
     md = body.fetch("markdown")
-    assert_includes md, "## Was ändert sich 2027?"
+    assert_includes md, "## Was ändert sich 2028?"
     assert_no_match(/\{:/, md)
     assert_no_match(/\]\(\/(?!\/)/, md)
     assert_includes md, "](https://eeg-gruenlicht.at/blog-assets/lastspitze/"
